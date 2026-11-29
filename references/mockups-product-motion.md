@@ -118,3 +118,26 @@ Image 1 for a clean, readable hero hold.
 Negative prompt: warped typography, scrambled letters, melting faces, extra limbs, abrupt jump
 cuts, heavy camera shake, flickering contrast, watermark.
 ```
+
+---
+
+## 5. 125-Film Launch Corpus & Real-UI Capture Playbook (`motion-graphic-skill` · `saas-product-demo-video` · `ecommerce-video-skills`)
+
+Distilled from analyzing **125 top software launch films** (OpenAI, Anthropic/Claude, xAI, Manus, Google):
+- **Engine Split — Remotion vs. Single-File HTML/GSAP (`Claude Motion`):**
+  - Use **Remotion (React)** when you need beat-locked soundtrack cuts, reusable component libraries, or batch CSV rendering (`was→now` pricing across 50 SKUs).
+  - Use **Single-File HTML + GSAP / HyperFrames** when you want an instant scrubbable browser preview and deterministic headless-Chromium → FFmpeg MP4 in minutes with zero build tooling.
+- **Real-UI Capture & Screenshot-to-Demo Rules:**
+  - Record real product UI at **constant frame rate (CFR 60fps)** — convert any VFR screen recording (`ffmpeg -vsync cfr -r 60`) before importing!
+  - Strip browser chrome, debug bars, and dummy Lorem Ipsum; drive **synthetic smooth cursor + click ripple + 1.4× spring zoom-to-region** onto the ONE button/feature that proves the value prop.
+  - Pair every major UI click/transition with a crisp tactile micro-SFX (`soft mechanical click`, `air whoosh`, `warm sub-pop`) synced within `±1 frame` to the hit.
+- **Pre-Launch Teaser Ladder:** Ship a `6–10s` silhouette/motif teaser 48h prior → full `30–45s` launch film (`16:9 + 9:16 + 4:5` masters) → 3 tight `12s` feature cutdowns.
+
+---
+
+## 6. Blender 3D Product Films & Baked Physics Recipes (`brief2mp4` · `motion-tools-and-skills` · `scenario-blender-*`)
+
+When an AI video model cheats rigid-body physics ("parts fall & settle", "silk cloth drapes over phone", "hinged lid folds open"), switch to **deterministic Blender Cycles / Three.js Python**:
+- **6 Battle-Tested Blender Motion Recipes (`brief2mp4`):** (1) Seamless infinite orbit loop · (2) Marker-driven speed retiming · (3) Real cloth-sim reveal drop · (4) Hinged mechanical chain · (5) Exact origami/packaging paper fold · (6) Planted-foot character walk (zero foot sliding).
+- **Studio Render Stack:** Import CAD/GLB → PBR materials with subtle micro-roughness/fingerprint wear → 3-point motivated studio HDRI/area lights → **AgX color management** (never raw sRGB blown highlights!) → multi-pass verify (`preview frame → mesh/framing audit → final Cycles render`).
+- **Image → Rigged 3D (`img2threejs` / `Meshy` / `Hunyuan3D` / `TRELLIS`):** Turn a single clean product photo into an interactive WebGL/Three.js camera-controlled turntable or isometric animated **Anatomy Explainer Machine** (live spinning internals + clean data readout) captured deterministically to MP4.

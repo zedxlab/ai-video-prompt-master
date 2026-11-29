@@ -1,0 +1,33 @@
+{
+  "name": "ai-video-prompt-master",
+  "version": "4.0.0",
+  "description": "All-in-one AI Video Director, Always-On Prompt Auto-Enhancer, Video Editor (FFmpeg/Remotion/HyperFrames), Ad/UGC Strategist, SaaS/3D Mockup Architect, 3D/Pixar/Zack-D/Anime/Claymation & Multilingual Lip-Sync Skill synthesized from 60+ open-source GitHub repositories.",
+  "author": {
+    "name": "ZedX Lab",
+    "url": "https://github.com/zedxlab"
+  },
+  "homepage": "https://github.com/zedxlab/ai-video-prompt-master",
+  "repository": "https://github.com/zedxlab/ai-video-prompt-master",
+  "license": "MIT",
+  "skills": [
+    "."
+  ],
+  "keywords": [
+    "ai-video",
+    "prompt-engineering",
+    "auto-enhancer",
+    "seedance",
+    "veo-3",
+    "sora-2",
+    "ltx-2",
+    "kling-3",
+    "video-editing",
+    "ffmpeg",
+    "remotion",
+    "ugc-ads",
+    "3d-animation",
+    "claude-skill",
+    "codex-skill",
+    "openclaude"
+  ]
+}

@@ -73,3 +73,28 @@ Keep each character's voice individually recognizable — never make them sound 
 | Wrong character's mouth moves / double talking | Wide group shot with 2+ faces + unclear speaker ownership | Switch to clean 1-speaker medium close-up cuts + `"Only [Speaker] moves their mouth; others keep mouths closed"` |
 | Audio pops/clicks between stitched clips | Hard splice on raw AAC packets without edge fade | Normalize all clips to `44100 Hz` stereo + `afade=t=in:st=0:d=0.05` and `afade=t=out` + `dynaudnorm` before lossless concat |
 | Video plays black / fails in mobile Chrome or web viewer | Raw Seedance output is 10-bit HEVC (`yuv420p10le`) | Re-encode master delivery to **8-bit H.264 High (`yuv420p`) + AAC + `-movflags +faststart`** |
+| Neutral ref-sheet look flattens dramatic scene | Reusing flat-light ref prompt tokens inside dramatic video prompt | **Visual Fingerprint Phase Isolation:** Keep neutral `#737373` light on Ref Sheets ONLY; remove flat-light keywords during scene keyframes/video! |
+
+---
+
+## 5. Continuity Geometry & Multi-Episode Bible (`DirectorSKILL` · `OnlyShot` · `ManjuForge` · `higgsfield`)
+
+AI video models have **zero spatial memory** of where the previous shot placed the camera — you MUST engineer continuity explicitly across every cut:
+
+### A. Four Sacred Continuity Geometry Laws
+1. **180° Axis of Action:** Lock which side of frame each speaker occupies (`"Character A stays frame-left looking right; Character B stays frame-right looking left"`) across the entire conversation — never accidentally flip sides!
+2. **30° Cut Rule:** Between consecutive shots of the same subject, shift camera angle ≥30° OR change shot scale dramatically (`Medium → Tight Close-Up`) so cuts feel intentional instead of broken jump-cuts.
+3. **Screen Direction Lock:** If a hero walks/drives `left → right` in Shot 1, keep them moving `left → right` in Shot 2 unless you explicitly show the turn on screen.
+4. **Eyeline Match:** State the exact off-screen gaze direction (`"looks slightly right of camera lens toward unseen listener"`) on every dialogue close-up.
+
+### B. Industrial Ref-Sheet & Scale-Lock Asset Pack (`higgsfield` + `OnlyShot`)
+- **Plain-Grey Sheet Law:** Generate individual full-body turnaround PNGs on flat `#737373` neutral grey (or true transparent RGBA) — never busy backgrounds.
+- **Two-Close-Up Creature/Hero Sheet + Face-Lock Crop:** Pair full-body sheets with a crisp tight facial close-up so micro-details (scars, fur stripes, jewelry, eye flecks) never blur.
+- **Size-Ref Frame:** Whenever two characters of very different heights appear together (e.g., giant lion vs. small monkey), generate ONE neutral side-by-side scale reference frame so relative heights never fluctuate across shots!
+- **Variable Shot Rhythm:** Never lock every shot of a series to robotic `5s / 5s / 5s` — vary beat lengths intentionally (`4s` reactions, `5–6s` dialogue turns, `7–10s` dramatic reveals / emotional holds).
+- **Multi-Episode Memory Ledger (`ManjuForge`):** For episodic dramas (5–30 episodes), track persistent files (`story-bible.md`, `cast-sheet.md`, `voice-registry.md`, `prop-inventory.md`, `location-bible.md`, `shot-ledger.csv`, `foreshadowing-log.md`) so props, injuries, wardrobe, and plot payoffs never break across episodes.
+
+### C. Avatar & Digital-Human Dual Hard Gates (`duix-skills` · `avatar-skills` · `HeyGen MCP`)
+- When driving paid avatar/lip-sync platforms (`HeyGen MCP`, `Duix`, `Sync Labs`, `ElevenLabs` voice clones):
+  1. **Hard Gate 1 (Voice & Asset Validation):** Confirm clean single-face reference frame (zero burned subtitles, sharp lighting, empty hands) AND user-approved voice ID before running.
+  2. **Hard Gate 2 (Cost Dry-Run):** Always show estimated duration/credit cost before firing batch avatar renders.

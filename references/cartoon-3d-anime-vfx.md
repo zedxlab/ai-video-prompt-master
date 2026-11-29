@@ -98,5 +98,22 @@ subtitles, watermark.
 
 ### C. Multi-Character 3D Talking-Animal Cinema (`15s`, `9:16` — Proven Live Pipeline!)
 1. **Asset Prep First:** Generate individual full-body, front-facing **transparent RGBA PNGs** (`FLUX.2 [max]` on neutral `#737373` studio backdrop → `BiRefNet 2` background removal) with strict visual consistency locks (fur pattern, eye color, exact outfit & jewelry).
-2. **Visual Reference Map:** Pass 2–4 active cast PNGs into Seedance 2.5 `ref2vid` (`Image 1`, `Image 2`, `Image 3`) and lock `"Preserve exact species, face, fur pattern, clothing, and accessories from each reference image"`.
-3. **Cut cleanly between single speakers** in steady medium close-ups using the **Voice & Lip-Sync System** (`references/voice-lipsync-continuity.md`).
+2. **Anti-Human / Anti-Chibi Lock (`OnlyShot`):** For EVERY non-human / anthropomorphic animal or creature protagonist, explicitly include **`NOT human — preserve full animal head, snout/muzzle, ears, fur simulation, and species proportions`** so video models never drift toward human/chibi anatomy.
+3. **Visual Reference Map:** Pass 2–4 active cast PNGs into Seedance 2.5 `ref2vid` (`Image 1`, `Image 2`, `Image 3`) and lock `"Preserve exact species, face, fur pattern, clothing, and accessories from each reference image"`.
+4. **Cut cleanly between single speakers** in steady medium close-ups using the **Voice & Lip-Sync System** (`references/voice-lipsync-continuity.md`).
+
+---
+
+## 5. Hand-Painted Cartoons, 82 Art Forms, Blender 2.5D & Lyric MVs (`ClaudeAnimationBase` · `brief2mp4` · `vocaloid-style-mv-pipeline`)
+
+### A. Hand-Painted Watercolour / Storybook Cartoons (`p5.js` + `p5.brush`)
+- **Acted Emotion Library:** Never animate generic smiling blobs — plan from concrete acted beats (31 distinct facial/body poses: hesitant peek, puffed-cheek stubbornness, slumped defeat, wide-eyed epiphany, triumphant hop).
+- **Visual Craft:** Textured cold-press paper background layer, organic hand-drawn charcoal/ink outlines with slight frame-to-frame line boil (`8–12fps` on twos/threes), loose bleeding watercolour fills, and gentle squash-and-stretch anticipation frames.
+
+### B. Blender Grease Pencil 2.5D & Sculpted Hair/Fur (`scenario-blender-*`)
+- **2.5D Hybrid Look:** Build real 3D camera parallax sets in Blender + draw expressive Grease Pencil ink strokes & Line Art modifiers directly onto 3D meshes for *Spider-Verse* / *Arcane* painterly motion.
+- **Fur & Micro-Surface Realism:** Combine Essentials hair curves with density masks/partings + soft subsurface scattering (SSS) + AgX color management so 3D creatures feel touchable rather than waxy.
+
+### C. Vocaloid / Hand-Drawn Lyric Music Videos & 82 Art-Form Style Shifts
+- **Lyric MV Pipeline:** Lock character expression sprites/keyframes + beat-synced kinetic typography + WebGL/Canvas2D camera sweeps synced to bar markers.
+- **Style-Transfer & 82 Art Forms:** Specify the EXACT historical/tactile medium instead of generic "artistic" (`Madhubani folk ink & mineral pigment`, `Japanese Ukiyo-e woodblock grain`, `1920s silent-film iris matte & sepia flicker`, `risograph halftones`, `synthwave VHS scanlines`, `impasto palette-knife oil paint with visible brushstroke ridges`).

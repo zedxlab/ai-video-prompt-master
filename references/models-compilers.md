@@ -139,4 +139,27 @@ LTX-2.5 uses a **Gemma 4 12B** text encoder trained on rich natural cinematograp
 | **Kling 3.0 / Omni** | Structured shot + physical action + motion control; `5–15s`; EN or ZH | Dedicated field — great for `sliding feet, extra fingers, rubber limbs, morphing props` | Aggressive pre-gen word filter rejects entire prompt on 1 flagged anatomy/contact word. |
 | **Wan 2.7** | Clear physical motion prose (`2–15s`, `720p/1080p`); EN or ZH (ZH boosts start/end frame adherence) | Robust dedicated negative field | Lenient when self-hosted; keep physics simple on fast turns. |
 | **MiniMax H3** | Explicit `<Subject N>` / `<Picture N>` ref syntax; `4–15s` with synced audio | Sparse negative field (specific artifacts only) | Ultra-fast Turbo/Hyper tiers (~14s) great for rapid action/stylized drafts. |
-| **Runway Gen-4 / 4.5** | Crisp, concise positive cinematography; `5s` or `10s`; VFX & commercial king | **NEVER use negative prompts or `no X` phrasing!** (`no X` can summon `X`.) | Describe ONLY what must appear on screen. |
+| **Runway Gen-4 / 4.5** | Crisp, concise positive cinematography; `5s` or `10s`; VFX & commercial king; **Aleph 2** for V2V swap/remove/restyle | **NEVER use negative prompts or `no X` phrasing!** (`no X` can summon `X`.) | Describe ONLY what must appear on screen; pin keyframes carefully. |
+| **Kling V4 / 3.0 Motion Control & Avatar** | Choose current V3/V4 multi-shot, Omni-ref, Motion Control (driving video + portrait still), or Lipsync/Avatar | Dedicated negative field (`sliding feet, extra fingers, morphing props`) | Never pass BOTH audio AND text to lipsync; empty hands on avatar portrait stills. |
+| **Vidu (Q2 / Reference)** | Text, I2V, start/end frames, or multi-reference; two prompt shapes (concise action vs structured beat) | Sparse artifacts-only negative field | Watch per-tier asset caps and explicit music toggle traps (turn off auto-BGM for dialogue). |
+| **Grok Imagine Video** | One dedicated member per mode (first-frame, `@image` ref, edit, extend); prompted native audio & dialogue | Fold constraints positively | Watch resolution/preprocessing caps; keep action single-focus. |
+| **Gemini Omni Video** | First-frame, reference-driven identity, edit, extend, motion-locked restyles + native prompted audio | Plain noun list if negative field present | Great for rapid coherent restyles when motion comes from a driving clip. |
+| **Luma Ray 3 / Dream Machine** | Generate, edit, reframe, modify; supports seamless loops, HDR, and start/end anchor frames | Positive phrasing preferred | Check option vetoes before combining 10s + loop + HDR + anchors simultaneously. |
+
+---
+
+## 6. Universal Cross-Model Prompting Frameworks (v4.0)
+
+### A. The MCSLA Formula (Quick Universal Spine)
+Before compiling to any engine, lock all 5 anchors:
+`M (Model & Mode)` · `C (Camera, Lens & Motivated Move)` · `S (Subject + Identity/Imperfection Locks)` · `L (Light Direction, Kelvin & Palette)` · `A (Single Clear Action + Terminal End State + Sound Hierarchy)`
+
+### B. Industrial 4-Mode Video Router (Storyboard-First Economics)
+For multi-shot projects (films, ads, dramas), NEVER burn expensive T2V rolls blindly — route every shot to the cheapest, highest-control mode:
+1. **`image2video` (80% of shots — Default):** Generate & approve the static keyframe FIRST (**18× cheaper** than retrying video), then animate it with clean motion + audio prompt.
+2. **`frames2video` / First+Last Frame (10% — Hero Transitions & Climaxes):** Lock both start AND end frames so camera reveals, morphs, and transformations cannot wander.
+3. **`multiframe2video` (5% — Complex One-Takes):** Pass 2–8 ordered keyframes for choreographed multi-beat camera trajectories.
+4. **`multimodal2video` / Omni-Reference (5% — Multi-Character / Brand Consistency):** Pass `@Image` character sheets + `@Video` camera/motion refs + `@Audio` voice anchors (`Seedance 2.5` up to 50 refs).
+
+### C. Empirical 7-Element Audit (Measured Across 150 Rendered Clips)
+Data from 150 real rendered Seedance/video clips (`seedance-prompts-mcp`) proves **Camera** and **Audio** are the #1 and #2 fields people accidentally leave unspecified — handing them over to random AI defaults! Always explicitly specify all 7: **Style · Scene · Subject · Camera · Lighting · Sound · Timeline**.

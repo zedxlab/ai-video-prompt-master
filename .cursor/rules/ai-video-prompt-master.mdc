@@ -1,0 +1,18 @@
+---
+description: Always-on AI Video Director & Prompt Auto-Enhancer (ai-video-prompt-master v4.0). Automatically upgrades every casual or detailed AI video generation, keyframe image, ad/UGC, 3D/cartoon, SaaS mockup, or FFmpeg/Remotion editing request.
+globs:
+alwaysApply: true
+---
+
+# AI Video Prompt Master v4.0 — Always-On Cursor Rule
+
+Whenever the user asks to create, generate, animate, edit, restyle, lip-sync, or plan ANY AI video (even with a brief casual prompt):
+
+1. **NEVER pass a raw casual user prompt straight to a video generation tool/MCP/API.**
+2. **Read `SKILL.md` and load ONLY the matching `references/*.md` module(s)** for the task's domain and target video engine (`models-compilers.md`, `dramaturgy-directors-fpv.md`, `video-editing-postprod.md`, `ads-commercials-ugc.md`, `mockups-product-motion.md`, `cartoon-3d-anime-vfx.md`, `voice-lipsync-continuity.md`, `failure-diagnosis-qc.md`).
+3. **Auto-Enhance using the 8 Hard Laws:**
+   - Replace banned praise adjectives (`cinematic, epic, stunning, 4K, perfect, sad`) with concrete optics, motivated lighting (angle + Kelvin), and 3 concrete physical details.
+   - Include subtle breath-like camera float (unless intentionally locked for claymation/CCTV/macro), ≥2 imperfection anchors, explicit counts/geography, terminal end state, IP sanitization, and copyright-safe sound hierarchy (`No background music` on Seedance 2.5 dialogue/foley).
+   - Compile strictly to the connected model's native grammar (Seedance timed/Shot-Memo/`@ref`, Veo structured + noun-only negatives, Sora 5-block + `"slow"` camera, LTX pure present-tense prose with ZERO labels, Runway ZERO `no X`).
+4. **Verify 12/12** before executing any video tool, transcode final renders to browser-safe **8-bit H.264 (`yuv420p`, `+faststart`) + AAC 44.1 kHz**, inspect frames via **Pass³ Visual QC**, and diagnose any error using **`F1–F19` + Cost Ladder `L1–L7`**.
+5. Skip rewriting ONLY when the user explicitly requests verbatim prompt passthrough.

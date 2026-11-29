@@ -1,78 +1,156 @@
-# AI Video Prompt Master (v3.0) — Complete Multi-Model Video Studio Skill
+# 🎬 AI Video Prompt Master (v4.0) — Universal Multi-Agent Video Studio Skill
 
-A unified, modular **Agent Skill Repository** combining **25+ top open-source GitHub repositories** into one battle-tested video production brain for **Claude Code, Cursor, Codex, Cline, Hermes Agent, and Arena**.
+[![Version](https://img.shields.io/badge/version-4.0.0-blue)](https://github.com/zedxlab/ai-video-prompt-master)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Agents](https://img.shields.io/badge/agents-Claude%20Code%20%7C%20OpenClaude%20%7C%20Codex%20%7C%20OpenCode%20%7C%20Cursor%20%7C%20Hermes-purple)](#install-for-any-ai-agent)
+[![Repos Synthesized](https://img.shields.io/badge/synthesized-60%2B%20GitHub%20repos-orange)](#synthesized-open-source-repositories-60-curated-sources)
 
-Covers the entire modern AI video stack: **Prompt Compilation** (`Seedance 2.5`, `Veo 3.1/Flow`, `Sora 2/Pro`, `LTX-2.5`, `Kling 3.0`, `Wan 2.7`, `MiniMax H3`, `Runway Gen-4.5`), **Video Editing & Post-Production** (`FFmpeg`, `Remotion`, `HyperFrames`, V2V editing), **Ads & Viral UGC**, **SaaS/Product Mockups**, **Cartoon / 3D / Pixar / Zack-D / Anime / Claymation**, and **Multilingual Voice Consistency & Lip-Sync**.
+An all-in-one, two-tier **Universal Agent Skill** synthesizing **60+ top open-source GitHub repositories** into a single production brain for **Claude Code, OpenClaude, OpenAI Codex CLI, OpenCode, OpenClaw, Cursor, Windsurf, Cline, and Hermes**.
+
+Turns ANY AI agent into an **Always-On Video Director & Prompt Auto-Enhancer**: even when a user types a casual 5-word prompt (*"make a cool 3D dragon video"* or *"ek car rain video banao"*), the agent automatically intercepts it, loads the exact matching reference module, compiles director-grade optics, dramaturgy, physics locks, copyright-safe audio, and native syntax for **11 AI video engines + 4 edit/code engines**, runs the connected video tool, and inspects the rendered video with **Pass³ Visual QC + `F1–F19` failure triage**.
 
 ---
 
-## Repository Structure
+## ⚡ Zero-Config Install — Just Give Your AI Agent This URL!
+
+You don't even have to configure anything manually. Just paste this single message into **Claude Code, OpenClaude, Codex, OpenCode, OpenClaw, Cursor, Windsurf, Cline, or Hermes**:
+
+> **Paste to your AI agent:**
+> `Read AGENT.md from https://github.com/zedxlab/ai-video-prompt-master, install this skill for your runtime, hook it into all of my connected video generation & editing tools, and use it to auto-enhance every future AI video request.`
+
+Your agent will automatically read [`AGENT.md`](AGENT.md) / [`AGENTS.md`](AGENTS.md) / [`CLAUDE.md`](CLAUDE.md), install the skill in its native directory, bind it as a pre-processor in front of every video tool/MCP/CLI it has, and auto-upgrade every future video prompt!
+
+---
+
+## 🚀 Install for Any AI Agent (CLI & Plugin Commands)
+
+### 1. Universal 1-Command Installer (All Harnesses at Once)
+```bash
+git clone https://github.com/zedxlab/ai-video-prompt-master.git /tmp/ai-video-prompt-master
+bash /tmp/ai-video-prompt-master/install.sh --all
+```
+
+### 2. Per-Agent Native Installation
+
+| Agent / Harness | Command |
+|---|---|
+| **Claude Code (Plugin)** | `claude plugin install zedxlab/ai-video-prompt-master` *(or `bash install.sh --claude`)* |
+| **Claude Code (Manual)** | `git clone https://github.com/zedxlab/ai-video-prompt-master.git ~/.claude/skills/ai-video-prompt-master` |
+| **OpenClaude** | `bash install.sh --openclaude` *(installs to `~/.openclaude/skills/` + `~/.claude/skills/`)* |
+| **OpenAI Codex CLI** | `codex plugin marketplace add zedxlab/ai-video-prompt-master --sparse .claude-plugin` *(or `bash install.sh --codex` → `~/.codex/skills/`)* |
+| **OpenCode / OpenClaw / `skills.sh`** | `npx skills add zedxlab/ai-video-prompt-master` *(or `bash install.sh --opencode --openclaw`)* |
+| **Cursor** | `bash install.sh --cursor` *(adds `.cursor/rules/ai-video-prompt-master.mdc` always-on rule + `.agents/skills/`)* |
+| **Hermes Agent** | `git clone https://github.com/zedxlab/ai-video-prompt-master.git ~/.hermes/skills/creative/ai-video-prompt-master` |
+| **Project-Scoped (Team Share)** | `bash install.sh --project` *(populates `.claude/skills/`, `.codex/skills/`, `.agents/skills/`, `.cursor/rules/`)* |
+
+---
+
+## 📁 Repository Architecture
 
 ```text
 ai-video-prompt-master/
-├── SKILL.md                                 # Master router, model matrix, 8 Hard Laws & 12-Point Audit
-├── README.md                                # Repo documentation, install guide & full source credits
+├── AGENT.md                                     # Autonomous AI agent bootstrap, tool hooking & always-on auto-enhancer guide
+├── AGENTS.md                                    # Universal OpenAI Codex / OpenCode / OpenClaw agent contract
+├── CLAUDE.md                                    # Native Claude Code / OpenClaude instructions
+├── SKILL.md                                     # Master v4.0 Router, Auto-Enhancer Protocol, 11-Engine Matrix, 8 Hard Laws & 12-Point Audit
+├── install.sh                                   # Universal multi-agent installer (--all, --claude, --openclaude, --codex, --cursor, --hermes)
+├── .claude-plugin/
+│   ├── plugin.json                              # Native Claude Code & Codex plugin manifest
+│   └── marketplace.json                         # Claude Code plugin marketplace metadata
+├── .cursor/rules/
+│   └── ai-video-prompt-master.mdc               # Native Cursor alwaysApply auto-enhancer rule
 └── references/
-    ├── models-compilers.md                  # Native compilers for Seedance 2.5, Veo 3.1, Sora 2, LTX-2.5, Kling, Wan, H3, Runway
-    ├── video-editing-postprod.md            # FFmpeg recipes, 10 movie color grades, -16 LUFS audio/ducking, cuts, Remotion/Disney 12 principles, AI V2V edits
-    ├── ads-commercials-ugc.md               # 10 D2C ad formats, TikTok Shop hooks, Product Fidelity Guards, luxury/macro/car/UGC blueprints
-    ├── mockups-product-motion.md            # 5-beat SaaS demo spine, HyperFrames/Remotion motion equations, 3D packaging/device/exploded mockups, poster-to-video
-    ├── cartoon-3d-anime-vfx.md              # Pixar/Disney 3D (10 lighting recipes), Zack D. Films 3D cutaways, Anime, Claymation, Talking-Animal 3D dramas
-    └── voice-lipsync-continuity.md          # Multi-shot continuity planner, Master Voice Lock, native-script Hindi/multilingual lip-sync, Zero-TTS @Audio chaining
+    ├── models-compilers.md                      # 11 Engines: Seedance 2.5/2.0, Veo 3.1/Flow, Sora 2/Pro, LTX-2.5, Kling V3/V4, Wan 2.7, MiniMax H3, Runway Gen-4.5/Aleph 2, Vidu, Grok Imagine, Luma Ray + MCSLA + 4-Mode Router
+    ├── dramaturgy-directors-fpv.md              # Scene Formula, 3 Details Law, Murch Rule of 6, 12 Director Lenses, Real-Footage Defect Packs (DV/VHS/Super8/Phone/CCTV), FPV Numbered-Stops & Red-Line Routes, Shot-Memo
+    ├── video-editing-postprod.md                # 6-Layer Stack, 12 Cut Types, 10 FFmpeg Film LUTs, -16 LUFS & Ducking, 5 Subtitles, Remotion 10 Motion Rules, Viral Shorts Transcript-First Clipping, Music Video Beat Sync, AI V2V Editing
+    ├── ads-commercials-ugc.md                   # 10 D2C Video Ad Formats, 7 UGC/Avatar Speaker Lanes, Fashion Lookbooks, Amazon/Shopify PDP Demos, Flash-Sale Batching, Surreal Viral Commercials, Product Fidelity Guard
+    ├── mockups-product-motion.md                # 5-Beat SaaS Story Spine, 125 Launch-Film Corpus, Motion Equations, Screenshot-to-Demo, 3D Packaging/Exploded/Blender Baked-Physics Recipes, Poster-to-Video
+    ├── cartoon-3d-anime-vfx.md                  # Theatrical 3D CGI (10 Lighting Matrix), Zack D. Films 3D Cutaways, Anime/Ghibli/Sakuga, Hand-Painted Watercolour (p5.brush), Stop-Motion Claymation, Talking-Animal 3D + Anti-Chibi Lock, 82 Art Forms
+    ├── voice-lipsync-continuity.md              # 180° Axis / 30° Cut / Eyeline Continuity, Storyboard-First 18× Cost-Cut, Plain-Grey + Size-Ref Sheets, Master Voice Lock, Zero-TTS Native-Script Lip-Sync (Hindi/Devanagari/Multilingual), Avatar Dual Hard Gates
+    └── failure-diagnosis-qc.md                  # 60-Second Triage Tree, Coded Failures F1–F19, Cost Ladder L1–L7, Three-Strike Rule, Pass³ Visual QC, 4-Critic Review, Before/After Auto-Enhancer Guide
 ```
 
 ---
 
-## Quick Install (Any Agent)
+## 📚 Synthesized Open-Source Repositories (60+ Curated Sources)
 
-```bash
-# Claude Code (project or global)
-cp -r ai-video-prompt-master ~/.claude/skills/ai-video-prompt-master
+### 1. Seedance 2.5 / 2.0 & Real-Footage / Shot-Memo Systems (10 Repos)
+1. [`dexhunter/seedance2-skill`](https://github.com/dexhunter/seedance2-skill) — Official `@reference` syntax, camera dictionary, video edit & extend patterns
+2. [`MichaelCao1/Videoprompt`](https://github.com/MichaelCao1/Videoprompt) — Production-grade Seedance 2.5 Shot-Memo format (`PACING/OPTICS/ACTION TIMING/POSITIVE CONSTRAINTS`)
+3. [`ianscrivener/seedance-prompt`](https://github.com/ianscrivener/seedance-prompt) *(adapted from `zhouwei713/seedance-prompt`)* — Real Footage Design, Equipment Defect Packs (`DV/VHS/Super8/Phone/CCTV`) & Atmosphere-to-Phenomenon table
+4. [`hanshs474/seedance-prompts-mcp`](https://github.com/hanshs474/seedance-prompts-mcp) — 150 real rendered Seedance 2/2.5 prompts & empirical 7-element audit
+5. [`ZeroLu/awesome-seedance-2.5`](https://github.com/ZeroLu/awesome-seedance-2.5) — Hyper-realistic handheld UGC selfie/vlog & micro-expression benchmarks
+6. [`ToseaAI/awesome-seedance-2.5-prompts`](https://github.com/ToseaAI/awesome-seedance-2.5-prompts) — 50-reference brand/character kits, 30s oners & region editing
+7. [`apimodels/awesome-seedance2.5-prompts`](https://github.com/apimodels/awesome-seedance2.5-prompts) — 30-second `[STAGE 1–3 / KEEP CONSISTENT]` long-take staging
+8. [`BeatAPI/awesome-seedance-2-5-prompts`](https://github.com/BeatAPI/awesome-seedance-2-5-prompts) — Multi-genre trailers, travel vlogs, anime & commercial prompts
+9. [`imagineVid/Awesome-seedance-2-5-prompts-and-skills`](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills) — Continuous blocking & tactile ASMR foley timing
+10. [`YouMind-OpenLab/awesome-seedance-2-prompts`](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) — 2,000+ community Seedance patterns & presets
 
-# Cursor / Codex / Generic Agent Skills folder
-cp -r ai-video-prompt-master .agents/skills/ai-video-prompt-master
-```
+### 2. Google Veo 3/3.1, OpenAI Sora 2, Lightricks LTX-2.5 & Multi-Model Compilers (12 Repos)
+11. [`agbelemi/google-flow-scripting-skill`](https://github.com/agbelemi/google-flow-scripting-skill) — `@PascalCase` continuity handles, storyboard-first QA & Flow profiles
+12. [`mxcapellani/veo3-cinematic-prompt-skill`](https://github.com/mxcapellani/veo3-cinematic-prompt-skill) — Verbatim non-English dialogue & Veo 3 audiovisual hierarchy
+13. [`Creatify-AI/ai-ad-prompt-guide`](https://github.com/Creatify-AI/ai-ad-prompt-guide) — Dedicated `veo-3.md` & `sora-2.md` blueprints, SLCT & Pass³ QC
+14. [`ai-boost/awesome-prompts`](https://github.com/ai-boost/awesome-prompts) — Official Sora 2 5-block cinema structure & multi-model prompts
+15. [`Lightricks/LTX-2`](https://github.com/Lightricks/LTX-2) & [`Lightricks/LTX-Video`](https://github.com/Lightricks/LTX-Video) — Official chronological prose rules, DFR/Distilled/Retake/DubIt pipelines
+16. [`benjiyaya/LTX-2.5-Agent-Prompt-Skill`](https://github.com/benjiyaya/LTX-2.5-Agent-Prompt-Skill) — LTX-2.5 6-part prose flow, native multishot transitions & Gemma 4 12B rules
+17. [`scenario-labs/skills`](https://github.com/scenario-labs/skills) — 70+ production skills spanning Kling V3/V4, Veo, Seedance, Wan, MiniMax H3, Runway Gen-4.5/Aleph 2, Vidu, Grok Imagine, Gemini Omni & Luma Ray
+18. [`uniqaiapp/awesome-ai-video-prompts`](https://github.com/uniqaiapp/awesome-ai-video-prompts) — Curated T2V/I2V prompts with model settings & why-it-works notes
+19. [`Serennity007/awesome-video-prompts`](https://github.com/Serennity007/awesome-video-prompts) — 200+ Sora, Runway, Pika & Kling prompt collections
+20. [`DSeaStar/awesome-kling`](https://github.com/DSeaStar/awesome-kling) — Kling 3.0 camera language & commercial prompts
+21. [`Alisa0808/vibe-creating-skill`](https://github.com/Alisa0808/vibe-creating-skill) — Portable bilingual Agent Skill across Claude Code, Codex, OpenClaw & Hermes
+22. [`issastash/AI_Complete_Prompting_Guides`](https://github.com/issastash/AI_Complete_Prompting_Guides) — 6-step video prompting framework across 2026 engines
+
+### 3. Cinema Dramaturgy, Directing, FPV Routes & Short-Drama Pipelines (12 Repos)
+23. [`smixs/visual-skills`](https://github.com/smixs/visual-skills) — Mandatory Dramaturgy Layer (Scene Formula, Details Law, Walter Murch Rule of Six, Three-Jobs Rule, Fincher/Spielberg/Kurosawa staging)
+24. [`wuwangzhang1216/DirectorSKILL`](https://github.com/wuwangzhang1216/DirectorSKILL) — 13-step director pipeline, 20 Director Style Lenses, 180°/30° Continuity Geometry & Coded Failure Manual (`F1–F19` + Cost Ladder `L1–L7`)
+25. [`OSideMedia/higgsfield-ai-prompt-skill`](https://github.com/OSideMedia/higgsfield-ai-prompt-skill) — MCSLA, DISCIPLINE 3-3-3 framework, Plain-Grey Ref Sheets, Size-Ref Frames, Soul ID & AI-VFX production law
+26. [`zhouwei713/fpv-immersive-video-prompting`](https://github.com/zhouwei713/fpv-immersive-video-prompting) — Route-first FPV prompting (Numbered Stops + Red-Line Path Control + multi-image asset packs)
+27. [`jnMetaCode/ai-shortfilm-prompts`](https://github.com/jnMetaCode/ai-shortfilm-prompts) — Mx-Shell 5-stage director system, 7 Hard Rules & 21 genre templates
+28. [`A-cat-with-carrots/OnlyShot`](https://github.com/A-cat-with-carrots/OnlyShot) — Phase 1.5 Storyboard-First (18× cheaper), 4-Mode Video Router, Visual Fingerprint Phase Isolation, Anti-Chibi clause & 17 Seedance failure modes
+29. [`zenstory-ai/drama-skills`](https://github.com/zenstory-ai/drama-skills) — Novel → script → 3-view character sheets → storyboards → QC for AI short dramas
+30. [`Anil-matcha/Open-AI-Micro-Drama-Generator`](https://github.com/Anil-matcha/Open-AI-Micro-Drama-Generator) — Multi-agent micro-drama pipeline (Seedance / Kling / Veo / Sora)
+31. [`mengxiujie/ManjuForge`](https://github.com/mengxiujie/ManjuForge) — 7 persistent memory files & 22 cross-file serial continuity checks
+32. [`suihe1/short-drama-production`](https://github.com/suihe1/short-drama-production) & [`xixihhhh/ai-short-drama-skill`](https://github.com/xixihhhh/ai-short-drama-skill) — Codex/Claude Code vertical & widescreen short-drama orchestration
+33. [`Hao0321/ai-media-generator`](https://github.com/Hao0321/ai-media-generator) & [`sanzxbt/short-drama-ai`](https://github.com/sanzxbt/short-drama-ai) — 7-stage photorealistic live-action actor-locked drama pipeline
+34. [`lemomo-ai/lemo-opuscar`](https://github.com/lemomo-ai/lemo-opuscar) — 99 codified film styles & evidence-film direction
+
+### 4. Video Editing, FFmpeg, Remotion, Viral Shorts & Music Videos (10 Repos)
+35. [`Rajbharti06/Ultimate-Video-Editing-Skills`](https://github.com/Rajbharti06/Ultimate-Video-Editing-Skills) — Three Laws, 12 cut types, 13 transitions, 10 FFmpeg movie LUTs, `-16 LUFS` mixing/ducking, 5 caption styles & Disney's 12 motion principles
+36. [`Donieaf1/ffmpeg-skill`](https://github.com/Donieaf1/ffmpeg-skill) *(upstream `kajisho5/ffmpeg-skill`)* — 42 deterministic FFmpeg tools (`probe → edit → verify`, `vidstab`, `broll`, `speedramp`, `HDR→SDR`, `delogo`)
+37. [`zaddy99999/video-editing-skills`](https://github.com/zaddy99999/video-editing-skills) — 8-skill FFmpeg short-form pipeline (`faster-whisper` word-safe cutting, 30ms fades, two-pass loudnorm, render-qc)
+38. [`eligapris/viral-clip-editor-skill`](https://github.com/eligapris/viral-clip-editor-skill) — Transcript-first long-form → viral vertical Shorts/Reels/TikToks with per-clip smart crop
+39. [`affaan-m/ECC`](https://github.com/affaan-m/ECC) (`video-editing/SKILL.md`) — 6-layer editing stack, silence/scene detection & social reframing
+40. [`haidrrrry/claude-remotion-skill`](https://github.com/haidrrrry/claude-remotion-skill) — 10 Non-Negotiable Remotion Motion Rules (zero linear ease, 5-layer stack, Ken Burns, mandatory frame QA)
+41. [`zhuyansen/awesome-claude-video-skills`](https://github.com/zhuyansen/awesome-claude-video-skills) — 180-repo security-graded AI video skill index
+42. [`TheMarco/claude-music-video`](https://github.com/TheMarco/claude-music-video) — Beat-grid bar-aligned music video assembly
+43. [`EGSECDA/vocaloid-style-mv-pipeline`](https://github.com/EGSECDA/vocaloid-style-mv-pipeline) — Hand-drawn lyric music video pipeline (`Canvas2D/WebGL2`)
+44. [`autoip/dreamfab`](https://github.com/autoip/dreamfab) & [`jnMetaCode/openshorts`](https://github.com/jnMetaCode/openshorts) — Local-first automated short-video, MV & explainer pipelines
+
+### 5. Ads, Commercials, Fashion, UGC & Talking Avatars (10 Repos)
+45. [`LichAmnesia/awesome-ad-video-prompts`](https://github.com/LichAmnesia/awesome-ad-video-prompts) — 52 high-craft D2C ad prompts across 10 formats + product fidelity guards
+46. [`Clipcat-ai/awesome-tiktok-shop-video-prompts`](https://github.com/topics/ugc-ads) — Reverse-engineered high-GMV TikTok Shop ad hooks
+47. [`cliprise/awesome-ai-video-ads-prompts`](https://github.com/cliprise/awesome-ai-video-ads-prompts), [`awesome-ai-product-video-prompts`](https://github.com/cliprise/awesome-ai-product-video-prompts) & [`awesome-ai-fashion-video-prompts`](https://github.com/cliprise/awesome-ai-fashion-video-prompts) — Direct-response, Amazon/Shopify PDP & Fashion Lookbook lock templates
+48. [`iart-ai/ecommerce-video-skills`](https://github.com/iart-ai/ecommerce-video-skills) — Screenshot → animated cursor/zoom demos, `was→now` flash-sale batching & photo slideshows
+49. [`freeonlinehub/ViralVideoPrompts`](https://github.com/freeonlinehub/ViralVideoPrompts) — Surreal/Whimsical/Macro/Miniature viral commercial concepts
+50. [`holy-templar/AD-RESTYLER`](https://github.com/topics/ad-creative?o=desc&s=stars) — V2V winning-ad motion restyling
+51. [`puntorigen/avatar-skills`](https://github.com/puntorigen/avatar-skills) — End-to-end AI avatar invention, camera angles, voice cloning, talking-head reels & Robust Video Matting
+52. [`duixcom/duix-skills`](https://github.com/duixcom/duix-skills) — Lip-synced digital-human generation with dual voice/credit hard gates
+53. [`coreyhaines31/marketingskills`](https://github.com/coreyhaines31/marketingskills/blob/main/skills/video/SKILL.md) — Programmatic vs AI Gen vs Avatar vs Repurposing router + HeyGen MCP
+54. [`Jamailar/adm-awesome-ai-video-generation`](https://github.com/Jamailar/adm-awesome-ai-video-generation) — Complete AI avatar, lip-sync & open-source video tooling directory
+
+### 6. SaaS Mockups, Product Launches, 3D Animation, Cartoons & Explainers (10 Repos)
+55. [`Reqeique/hyperframes-saas-demo`](https://github.com/Reqeique/hyperframes-saas-demo) — 5-beat SaaS story spine, `in/hold/out` motion equations, per-letter geometry & easing as emotion
+56. [`VoMinhKhoii/motion-graphic-skill`](https://github.com/VoMinhKhoii/motion-graphic-skill) — 125 launch-film corpus (OpenAI/Claude/xAI/Manus), real-UI capture & teaser ladders
+57. [`noamdorr/saas-product-demo-video`](https://github.com/noamdorr/saas-product-demo-video) — Remotion vs Single-HTML Claude Motion SaaS launch workflow
+58. [`EveryInc/product-launch-video`](https://github.com/EveryInc/product-launch-video) — Launch-video Remotion scaffold + 4-critic parallel review gate
+59. [`AKCodez/promo-video-skill`](https://github.com/akcodez/promo-video-skill), [`oil-oil/oil-showcase`](https://github.com/topics/product-demo), [`OutOfAmine/hype-reel`](https://github.com/topics/product-demo) & [`LeechQAQ/poster-to-video`](https://github.com/topics/marketing-video) — Rage Hook / Demo First promos, UI-as-code & poster-to-video workflows
+60. [`qualixar/brief2mp4`](https://github.com/qualixar/brief2mp4) — Text-to-MP4 via HTML/GSAP, Three.js & Blender Python + 6 baked physics recipes + 82 art forms
+61. [`Metba09/motion-tools-and-skills`](https://github.com/Metba09/motion-tools-and-skills) — 16 motion design skills (`video-shotcraft` 124 cards, `3d-product` Blender Cycles/AgX, `img2threejs`, `anatomy` isometric 3D machines)
+62. [`Anil-matcha/zack-d-films-ai-video-generator`](https://github.com/Anil-matcha/zack-d-films-ai-video-generator) & [`zeshanyousaf/zeesh-skills`](https://github.com/zeshanyousaf/zeesh-skills) — Zack D. Films 3D curiosity-loop cutaways & polymer clay SSS shaders
+63. [`adilfuza94-cpu/pixar-cinematic-prompts-skill`](https://github.com/adilfuza94-cpu/pixar-cinematic-prompts-skill) & [`artemnovitckii/claude-animation-skills`](https://github.com/artemnovitckii/claude-animation-skills) — Theatrical 3D 10-lighting matrix + 11 stylized explainer formats
+64. [`JohnHeibel/ClaudeAnimationBase`](https://github.com/JohnHeibel/ClaudeAnimationBase) & [`JohnHeibel/PDoomVideo`](https://github.com/JohnHeibel/PDoomVideo) — Hand-painted watercolour cartoons (`p5.js` + `p5.brush`, 31 acted emotions)
 
 ---
 
-## Synthesized Open-Source Repositories (25+ Curated Sources)
-
-### Seedance 2.5 / 2.0
-- [`dexhunter/seedance2-skill`](https://github.com/dexhunter/seedance2-skill) — Official `@reference` syntax, camera dictionary, video edit & extend patterns
-- [`ZeroLu/awesome-seedance-2.5`](https://github.com/ZeroLu/awesome-seedance-2.5) — Hyper-realistic UGC handheld selfie/vlog & micro-expression benchmarks
-- [`BeatAPI/awesome-seedance-2-5-prompts`](https://github.com/BeatAPI/awesome-seedance-2-5-prompts) — Curated Seedance 2.5 gallery across trailers, travel vlogs, anime & UGC
-- [`ToseaAI/awesome-seedance-2.5-prompts`](https://github.com/ToseaAI/awesome-seedance-2.5-prompts) — 50-reference character/brand kits, 30s oners & region editing
-- [`apimodels/awesome-seedance2.5-prompts`](https://github.com/apimodels/awesome-seedance2.5-prompts) — 30-second `[STAGE 1–3 / KEEP CONSISTENT]` long-clip architecture
-- [`imagineVid/Awesome-seedance-2-5-prompts-and-skills`](https://github.com/imagineVid/Awesome-seedance-2-5-prompts-and-skills) — Continuous long-take blocking & ASMR foley timing
-- [`YouMind-OpenLab/awesome-seedance-2-prompts`](https://github.com/YouMind-OpenLab/awesome-seedance-2-prompts) & [`issastash/AI_Complete_Prompting_Guides`](https://github.com/issastash/AI_Complete_Prompting_Guides) — 2,000+ community patterns & 6-step prompt formula
-
-### Google Veo 3 / 3.1, OpenAI Sora 2 & Lightricks LTX-2.5
-- [`agbelemi/google-flow-scripting-skill`](https://github.com/agbelemi/google-flow-scripting-skill) — `@PascalCase` continuity handles, storyboard-first QA, Flow production profiles
-- [`mxcapellani/veo3-cinematic-prompt-skill`](https://github.com/mxcapellani/veo3-cinematic-prompt-skill) — Verbatim non-English dialogue & Veo 3 audiovisual hierarchy
-- [`Creatify-AI/ai-ad-prompt-guide`](https://github.com/Creatify-AI/ai-ad-prompt-guide) — Dedicated `veo-3.md` & `sora-2.md` guides, SLCT framework & Pass³ QC
-- [`ai-boost/awesome-prompts`](https://github.com/ai-boost/awesome-prompts) & [`saren-ai/claude-skills`](https://github.com/saren-ai/claude-skills) — Official Sora 2 5-block template & multi-model production templates
-- [`Lightricks/LTX-2`](https://github.com/Lightricks/LTX-2) & [`Lightricks/LTX-Video`](https://github.com/Lightricks/LTX-Video) — Official Lightricks chronological prose rules, DFR/Distilled/Retake/DubIt pipelines
-- [`benjiyaya/LTX-2.5-Agent-Prompt-Skill`](https://github.com/benjiyaya/LTX-2.5-Agent-Prompt-Skill) — LTX-2.5 6-part prose flow, native multishot transitions & Gemma 4 12B constraints
-
-### Video Editing, Post-Production & Motion Craft
-- [`Rajbharti06/Ultimate-Video-Editing-Skills`](https://github.com/Rajbharti06/Ultimate-Video-Editing-Skills) — 12-part master editor: cuts, transitions, 10 FFmpeg film grades, `-16 LUFS` mixing, Disney's 12 motion principles
-- [`Donieaf1/ffmpeg-skill`](https://github.com/Donieaf1/ffmpeg-skill) — Two-tier agent architecture & deterministic `probe → edit → verify` FFmpeg workflow
-- [`haidrrrry/claude-remotion-skill`](https://github.com/haidrrrry/claude-remotion-skill) — Remotion motion craft + mandatory frame-inspection verification loop
-- [`affaan-m/ECC`](https://github.com/affaan-m/ECC) (`video-editing/SKILL.md`) — 6-layer editing stack, EDL cutting, silence/scene detection & social reframing
-
-### Commercials, Ads & Viral UGC
-- [`LichAmnesia/awesome-ad-video-prompts`](https://github.com/LichAmnesia/awesome-ad-video-prompts) — 52 high-craft video ad prompts across 10 D2C formats + fidelity guards
-- [`Clipcat-ai/awesome-tiktok-shop-video-prompts`](https://github.com/Clipcat-ai/awesome-tiktok-shop-video-prompts) — Reverse-engineered high-GMV TikTok Shop ad hooks & structures
-- [`DSeaStar/awesome-kling`](https://github.com/DSeaStar/awesome-kling) & [`uniqaiapp/awesome-ai-video-prompts`](https://github.com/uniqaiapp/awesome-ai-video-prompts) — Kling 3.0 / multi-model ad & camera movement libraries
-- [`holy-templar/AD-RESTYLER`](https://github.com/holy-templar/AD-RESTYLER) & [`cliprise/awesome-ai-video-ads-prompts`](https://github.com/cliprise/awesome-ai-video-ads-prompts) — Ad V2V restyling & UGC ad templates
-
-### Mockups, SaaS Demos & Product Motion
-- [`Reqeique/hyperframes-saas-demo`](https://github.com/Reqeique/hyperframes-saas-demo) — 5-beat SaaS story spine, motion equations, per-letter geometry & easing rules
-- [`AKCodez/promo-video-skill`](https://github.com/AKCodez/promo-video-skill) — Rage Hook / Demo First narratives, 3D browser mockups & multi-format `16:9 + 9:16`
-- [`oil-oil/oil-showcase`](https://github.com/oil-oil/oil-showcase), [`Alexwtlf/agentic-product-demo`](https://github.com/Alexwtlf/agentic-product-demo), [`OutOfAmine/hype-reel`](https://github.com/OutOfAmine/hype-reel), [`LeechQAQ/poster-to-video`](https://github.com/LeechQAQ/poster-to-video) — UI-as-code demos, screenshot mockups & poster-to-video workflows
-
-### Cartoon, 3D Animation, Anime & Explainers
-- [`Anil-matcha/zack-d-films-ai-video-generator`](https://github.com/Anil-matcha/zack-d-films-ai-video-generator) & [`zeshanyousaf/zeesh-skills`](https://github.com/zeshanyousaf/zeesh-skills) — Zack D. Films 3D curiosity-loop script, polymer clay SSS shaders & anatomical/mechanical cutaways
-- [`artemnovitckii/claude-animation-skills`](https://github.com/artemnovitckii/claude-animation-skills) — 11 stylized animation formats (3D explainer, Kurzgesagt, voxel, low-poly, line-art, exploded views)
-- [`adilfuza94-cpu/pixar-cinematic-prompts-skill`](https://github.com/adilfuza94-cpu/pixar-cinematic-prompts-skill) — Pixar/Disney 3D cinema consistency locks & 10-technique lighting reference
-- [`jnMetaCode/ai-shortfilm-prompts`](https://github.com/jnMetaCode/ai-shortfilm-prompts) — Mx-Shell 5-stage director system, 7 Hard Rules, 21 genre templates (claymation, anime-to-real, talking-animal vlog, micro-drama)
+## License
+MIT — free to fork, install, adapt, and hook into any AI agent or studio pipeline.

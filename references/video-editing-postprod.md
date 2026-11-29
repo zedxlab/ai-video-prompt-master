@@ -142,3 +142,34 @@ When editing existing footage *inside* an AI video model instead of FFmpeg:
 - **Weather / Time-of-Day Restyle:** `"Keep Video 1's exact camera movement, subject blocking, and choreography. Transform midday overcast light into twilight blue hour with wet rain-slicked asphalt and warm 3200K sodium streetlamp reflections."`
 - **Plot Twist / Expression Edit:** `"Keep Video 1's exact composition and lighting through 0–3s; at 3s shift the subject's expression from calm smile to startled stillness as a sudden gust of wind sweeps loose papers across the desk."`
 - **Time-Slice Fix (LTX-2.5 `RetakePipeline`):** Regenerate ONLY the glitched `2–4s` interval while locking the frames before and after!
+
+---
+
+## 6. Remotion 10 Non-Negotiable Motion Rules (`claude-remotion-skill`)
+
+Whenever building programmatic edits, intros, reels, captions, or B-roll composites in **Remotion**, enforce ALL 10 rules (violating even 2 produces the "generic AI template" look):
+1. **ZERO linear interpolation:** Every `interpolate()` uses an easing curve (`Easing.out(Easing.exp)`); every entrance prefers `spring()`; ALWAYS set `extrapolateLeft: "clamp", extrapolateRight: "clamp"`.
+2. **Multi-Property Entrances:** Animate **2–3 properties together** (`opacity + translateY + scale`). A lone opacity fade is banned.
+3. **Stagger Everything:** Lists, words, cards, rays use **3–6 frame offsets** — nothing enters simultaneously.
+4. **Faster Exits Than Entrances:** Exits exist intentionally (~10 frames out vs ~20 frames in).
+5. **5-Layer Scene Stack (Bottom → Top):** Drifting gradient mesh background → media assets → graphics/typography → unified color grade → subtle film grain + vignette. Never a flat solid background.
+6. **Ken Burns + `<OffthreadVideo>`:** Every still image gets gentle Ken Burns (`scale 1.0 → 1.08 + subtle pan`). Always use `<OffthreadVideo>`, never `<Video>`.
+7. **Idle Elements Breathe:** Anything static >2s gets subtle `Math.sin` micro-motion.
+8. **FPS-Derived Timing:** Derive every frame count from `useVideoConfig()` (`fps`), zero hardcoded magic numbers.
+9. **Single `src/theme.ts`:** Centralize all brand hex codes, easings, springs, and typography tokens in one theme file.
+10. **Mandatory Visual QA Loop:** Render → extract frames with FFmpeg → VISUALLY INSPECT every scene → fix → re-render.
+
+---
+
+## 7. Viral Short-Form Auto-Clipping & Music Video Beat-Grid Sync
+
+### A. Long-Form → Viral Shorts Pipeline (`video-editing-skills` + `viral-clip-editor-skill`)
+Pipeline: **`Source → Transcript (faster-whisper word timestamps) → Analyze Hooks → Per-Clip Smart Crop → Word-Safe Cut → Audio Polish → Burn Captions LAST → Render QC`**
+- **Transcript-First Always:** Pick clip cuts from word-level JSON transcripts, NEVER by guessing visually; **never cut inside a spoken word**; keep `100–250ms` speech padding ("margin") when trimming dead silence.
+- **Crop Per Clip, Not Per Video:** Speakers and screen demos shift position between segments — calculate `9:16` crop box independently per clip.
+- **Click-Free Cuts & Two-Pass Loudnorm:** Apply `30–60ms` edge audio fades on every cut, measure & verify `-16 LUFS` / `-1.5 dBTP` true peak, and detect black/frozen frames automatically (`blackdetect` / `freezedetect`).
+- **42-Tool Local FFmpeg Toolkit Patterns (`ffmpeg-skill`):** Use deterministic local FFmpeg ops for `vidstabdetect/vidstabtransform` (2-pass stabilization), `broll` overlay windows (preserving A-roll audio), `speedramp` segment factors, `delogo` redaction, `boomerang`/crossfade seamless loops, `HDR10/HLG → SDR BT.709` tone-mapping, and `showwaves` audiograms.
+
+### B. Music Video Beat-Grid Sync (`claude-music-video` · `scenario-seedance-music-video`)
+- **Detect BPM & Bar Grid First:** Cut shots strictly on whole bars or backbeats (never mid-measure unless intentional shock).
+- **Mute / Duck Shot Foley Under Master Track:** Generate silent or natural-ambience AI clips (`No background music`), duck production SFX `-14 to -20 dB` beneath the mastered song track, and sync lyric reveals word-for-word to Whisper/forced-alignment timestamps.
