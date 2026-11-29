@@ -5,6 +5,8 @@
 [![Agents](https://img.shields.io/badge/agents-Claude%20Code%20%7C%20OpenClaude%20%7C%20Codex%20%7C%20OpenCode%20%7C%20Cursor%20%7C%20Hermes-purple)](#install-for-any-ai-agent)
 [![Repos Synthesized](https://img.shields.io/badge/synthesized-86%2B%20GitHub%20repos-orange)](#synthesized-open-source-repositories-85-curated-sources)
 [![Live Video Examples](https://img.shields.io/badge/examples-10%20Live%20Genre%20Videos-red)](examples/README.md)
+[![Telegram](https://img.shields.io/badge/Telegram-@zade4everbot-26A5E4?logo=telegram&logoColor=white)](https://t.me/zade4everbot)
+[![Instagram](https://img.shields.io/badge/Instagram-@zade.py-E4405F?logo=instagram&logoColor=white)](https://instagram.com/zade.py)
 
 An all-in-one, two-tier **Universal Agent Skill** synthesizing **86+ top open-source GitHub repositories** into a single production brain for **Claude Code, OpenClaude, OpenAI Codex CLI, OpenCode, OpenClaw, Cursor, Windsurf, Cline, and Hermes** — complete with **[10 live QC-verified example videos across every genre (`examples/`)](examples/README.md)** showing plain user prompts vs. skill-enhanced results.
 
@@ -218,6 +220,32 @@ Every category below was generated end-to-end with this skill on **Seedance 2.5*
 84. [`geekjourneyx/awesome-ai-video-prompts`](https://github.com/geekjourneyx/awesome-ai-video-prompts) & [`laofa668/awesome-seedance-prompts`](https://github.com/laofa668/awesome-seedance-prompts) — Cross-model audio-visual sync & multi-genre prompt vaults
 85. [`oh-ashen-one/animated-short-storytelling`](https://github.com/oh-ashen-one/animated-short-storytelling) — Living `SKILL.md` + `LEARNINGS.md` scored production log for animated short films
 86. [`Johncross-Marvin/videoexpress-viral-story-agent`](https://github.com/Johncross-Marvin/videoexpress-viral-story-agent) — 5–20 minute multi-character long-form storytelling, Script Retention QA Gate & Two-Slot Cast Rotation
+
+---
+
+## 📬 Contact
+
+Have questions, custom AI video requests, or collaborations? Reach out directly:
+
+<p>
+  <a href="https://t.me/zade4everbot">
+    <img src="assets/icons/telegram.svg" width="28" height="28" alt="Telegram" align="absmiddle" />
+  </a>
+  &nbsp;
+  <strong>Telegram:</strong> <a href="https://t.me/zade4everbot">@zade4everbot</a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://instagram.com/zade.py">
+    <img src="assets/icons/instagram.svg" width="28" height="28" alt="Instagram" align="absmiddle" />
+  </a>
+  &nbsp;
+  <strong>Instagram:</strong> <a href="https://instagram.com/zade.py">@zade.py</a>
+</p>
+
+<p>
+  <a href="https://t.me/zade4everbot"><img src="https://img.shields.io/badge/Telegram-@zade4everbot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @zade4everbot" /></a>
+  &nbsp;
+  <a href="https://instagram.com/zade.py"><img src="https://img.shields.io/badge/Instagram-@zade.py-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @zade.py" /></a>
+</p>
 
 ---
 
