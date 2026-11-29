@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Universal Installer for ai-video-prompt-master (v4.0.0)
+# Universal Installer for ai-video-prompt-master (v5.0.0)
 # Supports: Claude Code, OpenClaude, OpenAI Codex CLI, OpenCode, OpenClaw, Cursor, Windsurf, Cline, Hermes, and generic .agents/
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -9,7 +9,7 @@ SKILL_NAME="ai-video-prompt-master"
 
 usage() {
   cat <<EOF
-AI Video Prompt Master v4.0 — Universal Multi-Agent Installer
+AI Video Prompt Master v5.0 — Universal Multi-Agent Installer
 
 Usage:
   bash install.sh [OPTIONS]
@@ -116,4 +116,4 @@ for arg in "$@"; do
 done
 
 echo ""
-echo "🎬 AI Video Prompt Master v4.0 installed! Restart or start a new agent session to activate."
+echo "🎬 AI Video Prompt Master v5.0 installed! Restart or start a new agent session to activate."

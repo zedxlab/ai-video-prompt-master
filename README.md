@@ -1,11 +1,12 @@
-# 🎬 AI Video Prompt Master (v4.5) — Universal Multi-Agent Video Studio & 10-Genre Skill
+# 🎬 AI Video Prompt Master (v5.0) — Universal Multi-Agent Video Studio & 10-Genre Skill
 
-[![Version](https://img.shields.io/badge/version-4.5.0-blue)](https://github.com/zedxlab/ai-video-prompt-master)
+[![Version](https://img.shields.io/badge/version-5.0.0-blue)](https://github.com/zedxlab/ai-video-prompt-master)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Agents](https://img.shields.io/badge/agents-Claude%20Code%20%7C%20OpenClaude%20%7C%20Codex%20%7C%20OpenCode%20%7C%20Cursor%20%7C%20Hermes-purple)](#install-for-any-ai-agent)
-[![Repos Synthesized](https://img.shields.io/badge/synthesized-85%2B%20GitHub%20repos-orange)](#synthesized-open-source-repositories-85-curated-sources)
+[![Repos Synthesized](https://img.shields.io/badge/synthesized-86%2B%20GitHub%20repos-orange)](#synthesized-open-source-repositories-85-curated-sources)
+[![Live Video Examples](https://img.shields.io/badge/examples-10%20Live%20Genre%20Videos-red)](examples/README.md)
 
-An all-in-one, two-tier **Universal Agent Skill** synthesizing **85+ top open-source GitHub repositories** into a single production brain for **Claude Code, OpenClaude, OpenAI Codex CLI, OpenCode, OpenClaw, Cursor, Windsurf, Cline, and Hermes**.
+An all-in-one, two-tier **Universal Agent Skill** synthesizing **86+ top open-source GitHub repositories** into a single production brain for **Claude Code, OpenClaude, OpenAI Codex CLI, OpenCode, OpenClaw, Cursor, Windsurf, Cline, and Hermes** — complete with **[10 live QC-verified example videos across every genre (`examples/`)](examples/README.md)** showing plain user prompts vs. skill-enhanced results.
 
 Turns ANY AI agent into an **Always-On Video Director & Prompt Auto-Enhancer**: even when a user types a casual 5-word prompt (*"make a cool 3D dragon video"* or *"ek car rain video banao"*), the agent automatically intercepts it, loads the exact matching reference module, compiles director-grade optics, dramaturgy, physics locks, copyright-safe audio, and native syntax for **11 AI video engines + 4 edit/code engines**, runs the connected video tool, and inspects the rendered video with **Pass³ Visual QC + `F1–F19` failure triage**.
 
@@ -52,24 +53,51 @@ ai-video-prompt-master/
 ├── AGENT.md                                     # Autonomous AI agent bootstrap, tool hooking & always-on auto-enhancer guide
 ├── AGENTS.md                                    # Universal OpenAI Codex / OpenCode / OpenClaw agent contract
 ├── CLAUDE.md                                    # Native Claude Code / OpenClaude instructions
-├── SKILL.md                                     # Master v4.0 Router, Auto-Enhancer Protocol, 11-Engine Matrix, 8 Hard Laws & 12-Point Audit
+├── SKILL.md                                     # Master v5.0 Router, Auto-Enhancer Protocol, 11-Engine Matrix, 8 Hard Laws & 12-Point Audit
 ├── install.sh                                   # Universal multi-agent installer (--all, --claude, --openclaude, --codex, --cursor, --hermes)
 ├── .claude-plugin/
 │   ├── plugin.json                              # Native Claude Code & Codex plugin manifest
 │   └── marketplace.json                         # Claude Code plugin marketplace metadata
 ├── .cursor/rules/
 │   └── ai-video-prompt-master.mdc               # Native Cursor alwaysApply auto-enhancer rule
-└── references/
-    ├── models-compilers.md                      # 11 Engines: Seedance 2.5/2.0, Veo 3.1/Flow, Sora 2/Pro, LTX-2.5, Kling V3/V4, Wan 2.7, MiniMax H3, Runway Gen-4.5/Aleph 2, Vidu, Grok Imagine, Luma Ray + MCSLA + 4-Mode Router
-    ├── genre-playbooks-10.md                    # 10 Master Genre Playbooks: Cinematic Movies, Anime Battles, Realistic Humans, Funny/Comedy/Memes, Horror & Thriller, Fantasy & Mythology, Action & Adventure, Nature & Wildlife, Product Ads, Multi-Scene Short Films
-    ├── dramaturgy-directors-fpv.md              # Scene Formula, 3 Details Law, Murch Rule of 6, 12 Director Lenses, Real-Footage Defect Packs (DV/VHS/Super8/Phone/CCTV), FPV Numbered-Stops & Red-Line Routes, Shot-Memo
-    ├── video-editing-postprod.md                # 6-Layer Stack, 12 Cut Types, 10 FFmpeg Film LUTs, -16 LUFS & Ducking, 5 Subtitles, Remotion 10 Motion Rules, Viral Shorts Transcript-First Clipping, Music Video Beat Sync, AI V2V Editing
-    ├── ads-commercials-ugc.md                   # 10 D2C Video Ad Formats, 7 UGC/Avatar Speaker Lanes, Fashion Lookbooks, Amazon/Shopify PDP Demos, Flash-Sale Batching, Surreal Viral Commercials, Product Fidelity Guard
-    ├── mockups-product-motion.md                # 5-Beat SaaS Story Spine, 125 Launch-Film Corpus, Motion Equations, Screenshot-to-Demo, 3D Packaging/Exploded/Blender Baked-Physics Recipes, Poster-to-Video
-    ├── cartoon-3d-anime-vfx.md                  # Theatrical 3D CGI (10 Lighting Matrix), Zack D. Films 3D Cutaways, Anime/Ghibli/Sakuga, Hand-Painted Watercolour (p5.brush), Stop-Motion Claymation, Talking-Animal 3D + Anti-Chibi Lock, 82 Art Forms
-    ├── voice-lipsync-continuity.md              # 180° Axis / 30° Cut / Eyeline Continuity, Storyboard-First 18× Cost-Cut, Plain-Grey + Size-Ref Sheets, Master Voice Lock, Zero-TTS Native-Script Lip-Sync (Hindi/Devanagari/Multilingual), Avatar Dual Hard Gates
-    └── failure-diagnosis-qc.md                  # 60-Second Triage Tree, Coded Failures F1–F19, Cost Ladder L1–L7, Three-Strike Rule, Pass³ Visual QC, 4-Critic Review, Before/After Auto-Enhancer Guide
+├── references/
+│   ├── models-compilers.md                      # 11 Engines: Seedance 2.5/2.0, Veo 3.1/Flow, Sora 2/Pro, LTX-2.5, Kling V3/V4, Wan 2.7, MiniMax H3, Runway Gen-4.5/Aleph 2, Vidu, Grok Imagine, Luma Ray + MCSLA + 4-Mode Router
+│   ├── genre-playbooks-10.md                    # 10 Master Genre Playbooks: Cinematic Movies, Anime Battles, Realistic Humans, Funny/Comedy/Memes, Horror & Thriller, Fantasy & Mythology, Action & Adventure, Nature & Wildlife, Product Ads, Multi-Scene Short Films
+│   ├── dramaturgy-directors-fpv.md              # Scene Formula, 3 Details Law, Murch Rule of 6, 12 Director Lenses, Real-Footage Defect Packs (DV/VHS/Super8/Phone/CCTV), FPV Numbered-Stops & Red-Line Routes, Shot-Memo
+│   ├── video-editing-postprod.md                # 6-Layer Stack, 12 Cut Types, 10 FFmpeg Film LUTs, -16 LUFS & Ducking, 5 Subtitles, Remotion 10 Motion Rules, Viral Shorts Transcript-First Clipping, Music Video Beat Sync, AI V2V Editing
+│   ├── ads-commercials-ugc.md                   # 10 D2C Video Ad Formats, 7 UGC/Avatar Speaker Lanes, Fashion Lookbooks, Amazon/Shopify PDP Demos, Flash-Sale Batching, Surreal Viral Commercials, Product Fidelity Guard
+│   ├── mockups-product-motion.md                # 5-Beat SaaS Story Spine, 125 Launch-Film Corpus, Motion Equations, Screenshot-to-Demo, 3D Packaging/Exploded/Blender Baked-Physics Recipes, Poster-to-Video
+│   ├── cartoon-3d-anime-vfx.md                  # Theatrical 3D CGI (10 Lighting Matrix), Zack D. Films 3D Cutaways, Anime/Ghibli/Sakuga, Hand-Painted Watercolour (p5.brush), Stop-Motion Claymation, Talking-Animal 3D + Anti-Chibi Lock, 82 Art Forms
+│   ├── voice-lipsync-continuity.md              # 180° Axis / 30° Cut / Eyeline Continuity, Storyboard-First 18× Cost-Cut, Plain-Grey + Size-Ref Sheets, Master Voice Lock, Zero-TTS Native-Script Lip-Sync (Hindi/Devanagari/Multilingual), Avatar Dual Hard Gates
+│   └── failure-diagnosis-qc.md                  # 60-Second Triage Tree, Coded Failures F1–F19, Cost Ladder L1–L7, Three-Strike Rule, Pass³ Visual QC, 4-Critic Review, Before/After Auto-Enhancer Guide
+└── examples/                                    # 🎬 10 LIVE SHOWCASE VIDEOS (All 10 Genres Generated With This Skill!)
+    ├── README.md                                # Visual gallery + Before vs. After Prompt comparisons + 1080p Release links
+    ├── index.html                               # Local dark cinema HTML5 video player gallery
+    ├── videos/                                  # 10 browser-safe 8-bit H.264 720p MP4s (17.1 MB total)
+    ├── thumbnails/                              # 10 hero poster JPG frames
+    └── prompts/                                 # 10 Before → After prompt breakdown Markdown cards
 ```
+
+---
+
+## 🎬 Live Video Showcase — All 10 Genres (`examples/`)
+
+Every category below was generated end-to-end with this skill on **Seedance 2.5** (`10s`, native foley, visually Pass³ QC-verified). Click any poster or link to watch the video or inspect the exact **Before → After** prompt transformation — full [`1080p` masters are attached to Release `v5.0.0`](https://github.com/zedxlab/ai-video-prompt-master/releases/tag/v5.0.0):
+
+| # | Genre Category | Preview | Watch & Compare |
+|---:|---|---|---|
+| **01** | **Cinematic / Movie Scenes** | [<img src="examples/thumbnails/01-cinematic-movie.jpg" width="220" alt="Cinematic Movie">](examples/videos/01-cinematic-movie.mp4) | [▶ Play `720p`](examples/videos/01-cinematic-movie.mp4) · [⬇ `1080p`](https://github.com/zedxlab/ai-video-prompt-master/releases/download/v5.0.0/01-cinematic-movie-1080p.mp4) · [📄 Prompt](examples/prompts/01-cinematic-movie.md) |
+| **02** | **Anime Videos** | [<img src="examples/thumbnails/02-anime-battle.jpg" width="220" alt="Anime Battle">](examples/videos/02-anime-battle.mp4) | [▶ Play `720p`](examples/videos/02-anime-battle.mp4) · [⬇ `1080p`](https://github.com/zedxlab/ai-video-prompt-master/releases/download/v5.0.0/02-anime-battle-1080p.mp4) · [📄 Prompt](examples/prompts/02-anime-battle.md) |
+| **03** | **Realistic Human Videos** | [<img src="examples/thumbnails/03-realistic-human.jpg" width="120" alt="Realistic Human">](examples/videos/03-realistic-human.mp4) | [▶ Play `720p`](examples/videos/03-realistic-human.mp4) · [⬇ `1080p`](https://github.com/zedxlab/ai-video-prompt-master/releases/download/v5.0.0/03-realistic-human-1080p.mp4) · [📄 Prompt](examples/prompts/03-realistic-human.md) |
+| **04** | **Funny / Comedy Videos** | [<img src="examples/thumbnails/04-funny-comedy.jpg" width="220" alt="Funny Comedy">](examples/videos/04-funny-comedy.mp4) | [▶ Play `720p`](examples/videos/04-funny-comedy.mp4) · [⬇ `1080p`](https://github.com/zedxlab/ai-video-prompt-master/releases/download/v5.0.0/04-funny-comedy-1080p.mp4) · [📄 Prompt](examples/prompts/04-funny-comedy.md) |
+| **05** | **Horror & Thriller** | [<img src="examples/thumbnails/05-horror-thriller.jpg" width="220" alt="Horror Thriller">](examples/videos/05-horror-thriller.mp4) | [▶ Play `720p`](examples/videos/05-horror-thriller.mp4) · [⬇ `1080p`](https://github.com/zedxlab/ai-video-prompt-master/releases/download/v5.0.0/05-horror-thriller-1080p.mp4) · [📄 Prompt](examples/prompts/05-horror-thriller.md) |
+| **06** | **Fantasy & Mythology** | [<img src="examples/thumbnails/06-fantasy-mythology.jpg" width="220" alt="Fantasy Mythology">](examples/videos/06-fantasy-mythology.mp4) | [▶ Play `720p`](examples/videos/06-fantasy-mythology.mp4) · [⬇ `1080p`](https://github.com/zedxlab/ai-video-prompt-master/releases/download/v5.0.0/06-fantasy-mythology-1080p.mp4) · [📄 Prompt](examples/prompts/06-fantasy-mythology.md) |
+| **07** | **Action & Adventure** | [<img src="examples/thumbnails/07-action-adventure.jpg" width="220" alt="Action Adventure">](examples/videos/07-action-adventure.mp4) | [▶ Play `720p`](examples/videos/07-action-adventure.mp4) · [⬇ `1080p`](https://github.com/zedxlab/ai-video-prompt-master/releases/download/v5.0.0/07-action-adventure-1080p.mp4) · [📄 Prompt](examples/prompts/07-action-adventure.md) |
+| **08** | **Nature & Wildlife** | [<img src="examples/thumbnails/08-nature-wildlife.jpg" width="220" alt="Nature Wildlife">](examples/videos/08-nature-wildlife.mp4) | [▶ Play `720p`](examples/videos/08-nature-wildlife.mp4) · [⬇ `1080p`](https://github.com/zedxlab/ai-video-prompt-master/releases/download/v5.0.0/08-nature-wildlife-1080p.mp4) · [📄 Prompt](examples/prompts/08-nature-wildlife.md) |
+| **09** | **Product & Advertisement** | [<img src="examples/thumbnails/09-product-ad.jpg" width="120" alt="Product Ad">](examples/videos/09-product-ad.mp4) | [▶ Play `720p`](examples/videos/09-product-ad.mp4) · [⬇ `1080p`](https://github.com/zedxlab/ai-video-prompt-master/releases/download/v5.0.0/09-product-ad-1080p.mp4) · [📄 Prompt](examples/prompts/09-product-ad.md) |
+| **10** | **Storytelling / Short Films** | [<img src="examples/thumbnails/10-storytelling-short-film.jpg" width="220" alt="Storytelling Short Film">](examples/videos/10-storytelling-short-film.mp4) | [▶ Play `720p`](examples/videos/10-storytelling-short-film.mp4) · [⬇ `1080p`](https://github.com/zedxlab/ai-video-prompt-master/releases/download/v5.0.0/10-storytelling-short-film-1080p.mp4) · [📄 Prompt](examples/prompts/10-storytelling-short-film.md) |
+
+👉 **[Open the full `examples/README.md` showcase gallery →](examples/README.md)**
 
 ---
 

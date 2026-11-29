@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Video Prompt Master — 10-Genre Live Video Showcase</title>
+<style>
+  :root { --bg:#0b0d12; --card:#131722; --border:#23293a; --text:#eef1f7; --muted:#9aa4b8; --accent:#f5c451; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  header { max-width:1280px; margin:0 auto; padding:36px 24px 16px; border-bottom:1px solid var(--border); }
+  header h1 { margin:0 0 8px; font-size:28px; letter-spacing:-0.02em; }
+  header p { margin:0; color:var(--muted); max-width:860px; }
+  .grid { max-width:1280px; margin:0 auto; padding:24px; display:grid; grid-template-columns:repeat(auto-fill,minmax(520px,1fr)); gap:22px; }
+  @media (max-width:600px) { .grid { grid-template-columns:1fr; padding:14px; } }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
+  .card-head { display:flex; align-items:center; gap:12px; padding:14px 16px; border-bottom:1px solid var(--border); }
+  .badge { background:var(--accent); color:#111; font-weight:800; font-size:13px; padding:4px 9px; border-radius:8px; }
+  .card-head h2 { margin:0; font-size:17px; }
+  .meta { margin:2px 0 0; font-size:12px; color:var(--muted); }
+  .media { background:#000; display:flex; justify-content:center; align-items:center; }
+  .media.wide video { width:100%; aspect-ratio:16/9; display:block; }
+  .media.vert video { height:420px; max-width:100%; display:block; }
+  .body { padding:14px 16px 16px; display:flex; flex-direction:column; gap:10px; font-size:13.5px; }
+  .before { background:#1b2030; border-left:3px solid #ef6c6c; padding:8px 10px; border-radius:6px; }
+  .craft { color:#cbd5e8; font-size:13px; }
+  details { background:#0e111a; border:1px solid var(--border); border-radius:8px; padding:8px 10px; }
+  summary { cursor:pointer; color:var(--accent); font-weight:600; font-size:13px; }
+  pre { white-space:pre-wrap; font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12px; color:#d7dfee; margin:10px 0 2px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>🎬 AI Video Prompt Master — 10-Genre Live Showcase</h1>
+    <p>All 10 videos generated using <code>SKILL.md</code> + <code>references/genre-playbooks-10.md</code> on Seedance 2.5 (10s, native foley, visually Pass³ QC-verified). Compare the plain 1-sentence input against the skill-enhanced prompt below each clip.</p>
+  </header>
+  <main class="grid">
+    
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">01</span>
+        <div>
+          <h2>Cinematic / Movie Scenes</h2>
+          <p class="meta">16:9 · 10s · Seedance 2.5 · 1.31 MB web / 4.35 MB 1080p</p>
+        </div>
+      </div>
+      <div class="media wide">
+        <video controls preload="metadata" playsinline poster="thumbnails/01-cinematic-movie.jpg">
+          <source src="videos/01-cinematic-movie.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="body">
+        <div class="before"><strong>Before (Plain Input):</strong> &ldquo;A woman sitting in a rainy diner at night looking at an old photo when someone walks in&rdquo;</div>
+        <div class="craft"><strong>Skill Craft:</strong> ARRI Alexa Mini LF 40mm anamorphic · 3200K lamp vs cobalt rain (`3:1`) · Physical subtext task (hands freezing mid-fold on door chime)</div>
+        <details>
+          <summary>View Full Skill-Enhanced Prompt</summary>
+          <pre>Anamorphic widescreen feature-film scene, ARRI Alexa Mini LF with 40mm anamorphic prime f/2.0, Kodak Vision3 500T subtle grain, handheld with extremely subtle breath-like camera float. 0.0-3.5s (Medium Shot): Inside a rain-streaked midnight diner booth, a warm 3200K tabletop lamp camera-left (3:1 key ratio) illuminates a weathered 35-year-old woman in a damp olive trench coat with cool cobalt neon rain streaking down wet glass behind her; she slowly folds an old creased photograph beside a steaming ceramic coffee mug on the worn tabletop. 3.5-7.5s (Slow Motivated Push-In): An off-screen brass door chime rings softly as the diner door opens. Her fingers freeze mid-fold on the creased paper; her jaw tightens almost imperceptibly, throat swallowing once as her eyes lift slowly toward off-camera right without turning her shoulders. 7.5-10.0s (Hold): Camera settles motionless on her half-lit gaze as neon-lit raindrops slide down the dark window glass behind her; hold naturally on living breath, no freeze-frame. Identity lock: consistent facial features, coat, photograph, and mug across every frame. Sound: Quiet steady rain tapping on glass, distant diner refrigerator hum, single brass door chime at 3.5s, crisp paper crease stopping suddenly. No background music, no musical score, no singing, no dialogue, no subtitles, no on-screen text.</pre>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">02</span>
+        <div>
+          <h2>Anime Videos</h2>
+          <p class="meta">16:9 · 10s · Seedance 2.5 · 3.41 MB web / 10.0 MB 1080p</p>
+        </div>
+      </div>
+      <div class="media wide">
+        <video controls preload="metadata" playsinline poster="thumbnails/02-anime-battle.jpg">
+          <source src="videos/02-anime-battle.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="body">
+        <div class="before"><strong>Before (Plain Input):</strong> &ldquo;Two anime swordsmen clashing on a rainy cyberpunk rooftop&rdquo;</div>
+        <div class="craft"><strong>Skill Craft:</strong> `SAKUGA-MLLM` + `08-anime-action` · Crisp 2D ink linework &amp; 2-tone cel shading · Planted pivot boot + radial rain shockwave · Zero 3D CGI lock</div>
+        <details>
+          <summary>View Full Skill-Enhanced Prompt</summary>
+          <pre>High-budget Japanese theatrical 2D hand-drawn cel anime action sequence, crisp variable black ink linework, 2-tone cel shading, painterly rain-soaked neon cyberpunk rooftop background, authentic 24fps sakuga animation, zero 3D CGI render. 0.0-2.0s (Extreme Close-Up): Wind whips damp dark hair across a young swordsman&#x27;s narrowed intense eyes; cyan raindrop streaks slash past frame as his gloved thumb pushes a matte-black sword guard open one inch with a crisp steel glint. 2.0-6.0s (Low-Angle Tracking Sakuga Burst): He pivots firmly off his planted rear boot, cracking wet concrete outward in flying gravel chips, launching forward in an explosive diagonal dash across the rain-slick rooftop as stark white-and-cyan kinetic smear frames and speed lines tear through the rain curtain, his blade clashing cleanly against a dark-armored rival&#x27;s steel guard in bright cyan-and-amber sparks. 6.0-10.0s (Dynamic 180-Degree Arc to Slow Settle): A concentric air shockwave blasts rainwater radially outward in backlit droplets; both swordsmen skid backward five meters leaving steaming boot tracks across wet puddles, chests heaving under flickering magenta-and-cyan city skyline lights. Consistent 2D hand-drawn cel anime aesthetic, zero 3D plastic look, zero gore or injury. Sound: Sharp metallic unsheath ring, violent air-slice whoosh, resonant steel blade parry clash with spark crackle, heavy rooftop rain roar. No background music, no musical score, no singing, no dialogue, no subtitles, no text.</pre>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">03</span>
+        <div>
+          <h2>Realistic Human Videos</h2>
+          <p class="meta">9:16 · 10s · Seedance 2.5 · 1.59 MB web / 5.6 MB 1080p</p>
+        </div>
+      </div>
+      <div class="media vert">
+        <video controls preload="metadata" playsinline poster="thumbnails/03-realistic-human.jpg">
+          <source src="videos/03-realistic-human.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="body">
+        <div class="before"><strong>Before (Plain Input):</strong> &ldquo;A young Indian guy drinking morning chai on his balcony&rdquo;</div>
+        <div class="craft"><strong>Skill Craft:</strong> Candid `9:16` smartphone micro-float · Authentic skin pores, light stubble, wind-tousled hair · Zero glossy studio light · Real kulhad chai micro-beats</div>
+        <details>
+          <summary>View Full Skill-Enhanced Prompt</summary>
+          <pre>Candid 2020s vertical smartphone lifestyle footage, 9:16, 24fps, slight natural handheld phone micro-float and subtle organic auto-exposure breathing, zero studio lighting, unedited real-world color. Subject: A 26-year-old South Asian man wearing a slightly wrinkled cream linen overshirt sitting on a sunlit apartment balcony overlooking warm morning city rooftops; authentic visible skin pores, light uneven stubble, natural dark eyebrows, stray wind-tousled hair strands. 0.0-3.5s: Eye-level candid handheld medium close-up; warm golden morning sunlight from side-left illuminates gentle steam rising from a small rustic terracotta clay cup of chai in his right hand as he takes a relaxed sip, squinting slightly against the morning breeze. 3.5-7.0s: He lowers the clay cup gently onto the weathered wooden balcony railing, glances naturally toward the phone lens with a genuine understated half-smile, blinks unhurriedly, and casually brushes back a stray hair strand. 7.0-10.0s: He turns his gaze warmly back out over the sunlit morning skyline as soft-focus pigeons glide past in the bright background; end naturally mid-breath, no freeze-frame. Sound: Soft natural morning breeze brushing phone microphone, distant Indian city birdsong and faint faraway street hum, crisp terracotta cup resting on wood, quiet relaxed exhale. No background music, no musical score, no singing, no voiceover, no subtitles, no on-screen text.</pre>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">04</span>
+        <div>
+          <h2>Funny / Comedy Videos</h2>
+          <p class="meta">16:9 · 10s · Seedance 2.5 · 1.04 MB web / 3.12 MB 1080p</p>
+        </div>
+      </div>
+      <div class="media wide">
+        <video controls preload="metadata" playsinline poster="thumbnails/04-funny-comedy.jpg">
+          <source src="videos/04-funny-comedy.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="body">
+        <div class="before"><strong>Before (Plain Input):</strong> &ldquo;A proud office guy talking seriously while an espresso machine sprays milk behind him and his coworker doesn&#x27;t care&rdquo;</div>
+        <div class="craft"><strong>Skill Craft:</strong> `DirectorSKILL` Comedy Law · Locked static `32mm f/8` deep focus (NO shallow DOF!) · Actor + foaming espresso disaster + deadpan reactor in ONE frame</div>
+        <details>
+          <summary>View Full Skill-Enhanced Prompt</summary>
+          <pre>Locked static tripod camera, 32mm deep-focus cinema lens at f/8 so BOTH foreground and background are completely tack sharp, eye-level documentary sitcom framing, flat bright even overhead office fluorescent lighting (2:1 ratio), ZERO camera movement, ZERO pan, ZERO zoom throughout. 0.0-4.0s: Inside a cluttered beige office breakroom, a proud earnest 35-year-old man in a crisp button-down shirt and striped tie stands center-left facing the camera, passionately explaining with confident serious hand gestures while cradling a plain white coffee mug, completely oblivious to the counter behind him. 4.0-7.5s: Directly behind him on the far kitchen counter (razor sharp in deep focus), a chrome office espresso machine sputters comically and shoots a steady silly arc of frothy white milk foam straight onto a potted plastic fern, while a completely deadpan woman coworker in a beige cardigan stands right beside the foaming machine calmly sipping from her teacup without blinking or attempting to turn it off. 7.5-10.0s: The oblivious man finishes his proud speech with a triumphant nod and confident thumbs-up to the lens, while the deadpan coworker in the sharp background stares silently straight into the camera for two full hilariously awkward seconds. Hold completely locked static frame. Sound: Quiet flat office fluorescent hum, muffled sputtering milk-frother hiss and gentle liquid splash into plastic leaves, completely awkward deadpan room silence. No background music, no musical score, no laugh track, no intelligible speech, no subtitles, no text.</pre>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">05</span>
+        <div>
+          <h2>Horror &amp; Thriller</h2>
+          <p class="meta">16:9 · 10s · Seedance 2.5 · 0.71 MB web / 2.41 MB 1080p</p>
+        </div>
+      </div>
+      <div class="media wide">
+        <video controls preload="metadata" playsinline poster="thumbnails/05-horror-thriller.jpg">
+          <source src="videos/05-horror-thriller.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="body">
+        <div class="before"><strong>Before (Plain Input):</strong> &ldquo;A woman alone in a dark kitchen at night hears the cellar door slowly creak open behind her&rdquo;</div>
+        <div class="craft"><strong>Skill Craft:</strong> `DirectorSKILL` Horror Law · Locked static `28mm` wide with load-bearing empty dark right third (`12:1`) · Cellar door opens into pitch void · Silence before reveal</div>
+        <details>
+          <summary>View Full Skill-Enhanced Prompt</summary>
+          <pre>A24 psychological horror feature film, 16:9 widescreen, LOCKED completely static 28mm wide-angle eye-level camera on a tripod, single warm overhead stove range-hood light casting steep 12:1 low-key shadow falloff across desaturated blue-green darkness, ZERO camera movement, ZERO pan, ZERO zoom, zero gore, zero monsters. Composition: Frame left-center shows a lone 28-year-old woman in an oversized grey sweater washing a ceramic plate at a kitchen sink with her back facing the deep unlit hallway occupying the entire right third of the frame. At the far dark end of that empty unlit hallway stands a closed wooden basement door. 0.0-4.0s: Steady eerie stillness; water runs softly over her hands at the sink. The dark hallway and closed door occupying the right third of the frame stay completely dark, empty, and motionless. 4.0-7.5s: Without anyone visible anywhere in the hallway, the distant wooden basement door in the dark background silently unlocks with a sharp click and swings slowly inward six inches on its own into pitch darkness — NO creature, NO person, ONLY the empty black doorway widening silently. 7.5-10.0s: Instantly sensing the draft and creak, the woman&#x27;s hands freeze motionless under the running faucet; her shoulders stiffen, breath catching as she very slowly begins turning her head over her right shoulder toward the pitch-black open doorway. Hold locked static wide frame. Sound: Soft steady kitchen tap water and faint refrigerator hum; at 4.5s the refrigerator hum cuts abruptly to dead quiet, followed by a single dry metallic latch click and slow eerie wooden hinge creak from the dark hallway. Strictly zero music, zero screech, zero dialogue, zero text.</pre>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">06</span>
+        <div>
+          <h2>Fantasy &amp; Mythology</h2>
+          <p class="meta">16:9 · 10s · Seedance 2.5 · 1.47 MB web / 5.27 MB 1080p</p>
+        </div>
+      </div>
+      <div class="media wide">
+        <video controls preload="metadata" playsinline poster="thumbnails/06-fantasy-mythology.jpg">
+          <source src="videos/06-fantasy-mythology.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="body">
+        <div class="before"><strong>Before (Plain Input):</strong> &ldquo;A giant dragon rising from a misty canyon in front of a traveler on a cliff&rdquo;</div>
+        <div class="craft"><strong>Skill Craft:</strong> Grounded IMAX `24mm` low-angle · Tiny saffron monk + scattering white cranes for monumental scale · Natural dawn mist + iridescent jade celestial guardian</div>
+        <details>
+          <summary>View Full Skill-Enhanced Prompt</summary>
+          <pre>Grounded live-action mythological epic film, 16:9 widescreen, 24mm low-angle wide prime lens, natural golden dawn sunlight breaking through alpine mountain mist, weathered tactile stone and jade palette, subtle handheld cinematic presence, photographic realism. 0.0-3.5s (Ground-Level Wide Behind Lone Scale Anchor): Viewed from behind a tiny lone monk in saffron-and-brown weathered linen robes standing on a carved sandstone terrace overlooking a vast mist-filled valley of ancient floating stone monoliths and waterfall cliffs; crisp morning breeze ripples prayer banners and tall mountain grass. 3.5-7.5s (Slow Sweeping Tilt-Up Monumental Reveal): Rising gracefully from the glowing golden valley clouds, a colossal iridescent jade-and-ivory feathered celestial serpent guardian — its long luminous ribbon-like tail weaving between giant mossy stone pillars — ascends majestically through shafts of dawn sunlight while tiny flocks of white cranes scatter past for monumental scale. 7.5-10.0s (Hold on Monumental Scale): The ancient celestial guardian arcs serenely overhead, shimmering golden mist and sparkling waterfall spray drifting down over the lone monk standing small on the ancient stone terrace below; hold steadily on the vast living frame. Sound: Pure dry natural ambient foley only — rushing distant mountain waterfalls, crisp alpine wind rustling fabric, distant crane calls, deep resonant wind-chime breeze. Strictly zero music, zero melody, zero humming, zero voiceover, zero subtitles.</pre>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">07</span>
+        <div>
+          <h2>Action &amp; Adventure</h2>
+          <p class="meta">16:9 · 10s · Seedance 2.5 · 1.81 MB web / 5.51 MB 1080p</p>
+        </div>
+      </div>
+      <div class="media wide">
+        <video controls preload="metadata" playsinline poster="thumbnails/07-action-adventure.jpg">
+          <source src="videos/07-action-adventure.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="body">
+        <div class="before"><strong>Before (Plain Input):</strong> &ldquo;A parkour runner sprinting across city rooftops and jumping a huge gap in slow motion&rdquo;</div>
+        <div class="craft"><strong>Skill Craft:</strong> `DirectorSKILL` Action Kinetic Loop (`run-up → takeoff → apex → landing`) · `21mm` full-body wide headroom lock · 40% mid-air apex speed ramp across skyscraper canyon</div>
+        <details>
+          <summary>View Full Skill-Enhanced Prompt</summary>
+          <pre>Grounded live-action blockbuster action film, 16:9 widescreen, ARRI Alexa Mini LF with 21mm wide spherical cinema lens f/2.8, FULL-BODY WIDE SHOT with generous headroom so the runner&#x27;s ENTIRE body from head to sneakers stays completely visible inside the frame at every single moment. Warm golden late-afternoon hard low sun (4:1 key ratio) cutting through hazy downtown skyscrapers, smooth wide lateral drone-tracking camera flying parallel left-to-right at exact runner velocity. 0.0-3.0s (Wide Full-Body Run-Up): Framed wide head-to-toe across concrete rooftops high above a sunlit city street; an agile athletic runner in a matte dark olive utility jacket, charcoal pants, and white sneakers sprints left-to-right, vaulting effortlessly over a low metal vent pipe with one firm hand plant kicking up sunlit concrete dust. 3.0-6.5s (Full-Body Gap Leap &amp; Apex Speed Ramp): At the rooftop precipice he launches powerfully off his planted right foot into a dramatic soaring full-body leap across a four-meter sunlit alley chasm between two high-rise buildings; at mid-air apex the camera pulls slightly wider in crisp 40 percent slow motion showing his ENTIRE outstretched silhouette head-to-toe clear against glowing golden city towers below. 6.5-10.0s (Planted Landing &amp; Roll Recovery): Time snaps instantly to 100 percent real-time; both sneakers strike the opposite roof with solid knee compression, rolling smoothly through a clean athletic shoulder tuck and springing right back up into a full-body sprint exiting frame-right. Strict framing lock: NEVER crop the runner&#x27;s head or feet; strict real-world gravity and physics. Sound: Crisp sneaker sprints on gravel roof, metal pipe palm slap, rushing wind across high-rise gap, solid concrete landing thud and roll. Strictly zero music, zero score, zero dialogue, zero text.</pre>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">08</span>
+        <div>
+          <h2>Nature &amp; Wildlife</h2>
+          <p class="meta">16:9 · 10s · Seedance 2.5 · 3.02 MB web / 10.24 MB 1080p</p>
+        </div>
+      </div>
+      <div class="media wide">
+        <video controls preload="metadata" playsinline poster="thumbnails/08-nature-wildlife.jpg">
+          <source src="videos/08-nature-wildlife.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="body">
+        <div class="before"><strong>Before (Plain Input):</strong> &ldquo;A sea turtle swimming gracefully over a sunlit tropical coral reef&rdquo;</div>
+        <div class="craft"><strong>Skill Craft:</strong> Natural-history `20mm` underwater dome · True depth falloff &amp; caustic god rays · Strict exact-count lock (`exactly one green sea turtle`) &amp; natural reef acoustics</div>
+        <details>
+          <summary>View Full Skill-Enhanced Prompt</summary>
+          <pre>Natural-history marine wildlife documentary footage, wide-angle underwater cinema dome lens (20mm f/2.8), true optical underwater depth falloff with vivid sharp foreground reef fading naturally into deep teal-blue ocean distance, gentle neutral-buoyancy camera glide, zero artificial studio lights. 0.0-3.5s: Drifting calmly just above a thriving sunlit tropical coral reef of intricate branching staghorn coral, textured brain coral, and gently swaying purple sea fans; bright noon sunlight pierces the rippling ocean surface overhead in shifting volumetric caustic light shafts across pale sand and coral ridges, tiny natural marine snow particles suspended in the gentle current. 3.5-7.5s: Exactly one lone green sea turtle enters smoothly from frame-left and glides serenely across the sunlit reef channel; slow deliberate authentic flipper strokes displace tiny shimmering schools of silver reef fish gracefully out of its path with genuine hydrodynamic water drag. 7.5-10.0s: Camera eases gently upward beside the lone sea turtle as it rises calmly toward the glowing rippling surface light shafts above; steady unhurried pace, zero sudden turns. Strict wildlife lock: natural sea turtle anatomy, exactly one turtle, zero cartoon eyes, zero human objects. Sound: Deep muffled underwater ocean current, delicate authentic crackling snapping-shrimp reef clicks, soft gentle water surge. No background music, no musical score, no singing, no narration, no subtitles, no text.</pre>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">09</span>
+        <div>
+          <h2>Product &amp; Advertisement Videos</h2>
+          <p class="meta">9:16 · 10s · Seedance 2.5 · 1.32 MB web / 3.83 MB 1080p</p>
+        </div>
+      </div>
+      <div class="media vert">
+        <video controls preload="metadata" playsinline poster="thumbnails/09-product-ad.jpg">
+          <source src="videos/09-product-ad.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="body">
+        <div class="before"><strong>Before (Plain Input):</strong> &ldquo;A luxury commercial of hot espresso pouring into a glass cup on a dark stone table&rdquo;</div>
+        <div class="craft"><strong>Skill Craft:</strong> `85mm` macro `9:16` luxury tabletop · ≤1.5s espresso crema hook · 100% rigid fluted-glass geometry guard · Clean upper-third dark negative space for post copy</div>
+        <details>
+          <summary>View Full Skill-Enhanced Prompt</summary>
+          <pre>High-end luxury tabletop commercial film, 9:16 vertical, 85mm macro cinema prime lens at f/2.8, ultra-crisp photorealistic liquid physics and glass refraction, dark textured charcoal basalt stone tabletop, moody warm amber key light (4:1 ratio) with crisp silver edge rim light, zero logos or text. 0.0-3.5s (Immediate Tactile Hook): Macro close-up of a heavy clear hand-blown fluted espresso glass resting motionless center-bottom as thick velvety dark-amber espresso pours steadily from a matte-black spout just above frame, cascading into the glass in glossy slow motion while swirling thick hazelnut-gold crema foam upward along the vertical inner glass ridges. 3.5-7.0s (Smooth 90-Degree Orbital Reveal): The espresso stream finishes cleanly with one final glistening drop; camera glides in a silky slow arc around the ribbed glass as delicate backlit steam curls upward through a warm light beam and golden micro-foam settles dynamically in rich espresso layers inside the glass. 7.0-10.0s (Clean Hero Composition): Camera eases smoothly back to a balanced luxury hero framing with generous clean dark charcoal negative space in the upper third of the frame, thin aromatic steam drifting gently upward off the glossy crema; hold naturally without freeze-frame. Product fidelity lock: the fluted clear glass maintains 100 percent rigid solid geometry and exact proportions across every frame with zero warping, melting, duplication, or fake printed labels. Sound: Warm velvety espresso liquid stream pouring into thick glass, gentle bubbly crema fizz settling, quiet tactile glass ambiance. No background music, no musical score, no singing, no voiceover, no subtitles, no text.</pre>
+        </details>
+      </div>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <span class="badge">10</span>
+        <div>
+          <h2>Storytelling / Short Films</h2>
+          <p class="meta">16:9 · 10s · Seedance 2.5 · 1.45 MB web / 4.63 MB 1080p</p>
+        </div>
+      </div>
+      <div class="media wide">
+        <video controls preload="metadata" playsinline poster="thumbnails/10-storytelling-short-film.jpg">
+          <source src="videos/10-storytelling-short-film.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="body">
+        <div class="before"><strong>Before (Plain Input):</strong> &ldquo;An old watchmaker waiting at a rainy train station sees his grown daughter step off the train&rdquo;</div>
+        <div class="craft"><strong>Skill Craft:</strong> 3-Beat Single-Take Emotional Narrative (`Waiting → Arrival Turn → Warm Payoff`) · Golden window shafts · Prop continuity motif (gold-mended teacup + marigolds)</div>
+        <details>
+          <summary>View Full Skill-Enhanced Prompt</summary>
+          <pre>Intimate multi-beat live-action short film sequence, 16:9 widescreen, 50mm cinema prime f/2.0, natural late-afternoon golden sunlight streaming diagonally through rain-streaked wooden workshop windows, grounded human eye-level camera with gentle motivated movement, continuous emotional story. 0.0-3.5s (Beat 1 - Waiting &amp; Prop Motif): Medium shot inside a quiet, cluttered handmade pottery studio; a kind 68-year-old artisan grandfather with silver hair, linen apron, and clay-dusted hands sits beside a wooden workbench carefully mending a small cracked blue-and-white ceramic teacup with gold lacquer while glancing quietly toward the frosted wooden shop door. 3.5-7.0s (Beat 2 - Arrival &amp; Recognition Turn): A tiny brass shop-door bell jingles lightly as the wooden door swings open, letting in cool blue rain air; his 28-year-old granddaughter in a damp mustard raincoat steps inside holding a small paper-wrapped bouquet of fresh yellow marigolds. The old artisan pauses mid-brushstroke, sets his fine brush down carefully, and looks up as warm joy lights up his weathered face. 7.0-10.0s (Beat 3 - Emotional Payoff): Camera glides softly closer as she smiles warmly, walks across the sunlit floorboards, and gently sets the yellow flowers right beside the gold-mended teacup while placing her hand lovingly over his clay-dusted hand; hold warmly on their smiling faces. Sound: Pure dry raw room foley only — light rain tapping glass window, single crisp brass shop bell at 3.5s, creaking wooden door, soft damp boot steps on wood floor, gentle paper rustle. Strictly zero music, zero melody, zero singing, zero humming, zero dialogue, zero subtitles.</pre>
+        </details>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

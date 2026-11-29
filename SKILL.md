@@ -9,7 +9,7 @@ description: >
   image prompts) for Seedance 2.5/2.0, Google Veo 3.1/Flow, OpenAI Sora 2/Pro, Lightricks
   LTX-2.5, Kling 3.0/V4, Wan 2.7, MiniMax H3, Runway Gen-4.5/Aleph 2, Vidu, Grok Imagine,
   Luma Ray, FFmpeg, Remotion, HyperFrames, and Blender before executing any video tool.
-version: 4.5.0
+version: 5.0.0
 license: MIT
 compatibility:
   - claude-code
