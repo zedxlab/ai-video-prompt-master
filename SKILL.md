@@ -2,14 +2,14 @@
 name: ai-video-prompt-master
 description: >
   Universal All-in-One AI Video Director, Always-On Prompt Auto-Enhancer, Video Editor,
-  Ad/UGC Strategist, Product/SaaS Mockup Architect & 3D/Cartoon/Anime Skill (v4.0).
-  Synthesizes 60+ open-source GitHub skill repositories for Claude Code, OpenClaude,
+  Ad/UGC Strategist, Product/SaaS Mockup Architect, 10-Genre Playbooks & 3D/Cartoon/Anime Skill (v4.5).
+  Synthesizes 85+ open-source GitHub skill repositories for Claude Code, OpenClaude,
   OpenAI Codex, OpenCode, OpenClaw, Cursor, Windsurf, Cline, and Hermes. Automatically
   intercepts and upgrades ANY casual or detailed AI video prompt (and storyboard/keyframe
   image prompts) for Seedance 2.5/2.0, Google Veo 3.1/Flow, OpenAI Sora 2/Pro, Lightricks
   LTX-2.5, Kling 3.0/V4, Wan 2.7, MiniMax H3, Runway Gen-4.5/Aleph 2, Vidu, Grok Imagine,
   Luma Ray, FFmpeg, Remotion, HyperFrames, and Blender before executing any video tool.
-version: 4.0.0
+version: 4.5.0
 license: MIT
 compatibility:
   - claude-code
@@ -76,6 +76,7 @@ Two-tier architecture: keep `SKILL.md` loaded every session, and read ONLY the s
 | User Request / Goal | Load Reference Module(s) |
 |---|---|
 | **Compiling for Seedance 2.5, Veo 3.1/Flow, Sora 2, LTX-2.5, Kling V3/V4, Wan 2.7, MiniMax H3, Runway Gen-4.5, Vidu, Grok Imagine, Luma Ray** | `references/models-compilers.md` |
+| **Genre-specific craft & copy-paste blueprints across ALL 10 genres: Cinematic Movie Scenes, Anime Battles, Realistic Humans, Funny/Comedy/Memes, Horror & Thriller, Fantasy & Mythology, Action & Adventure, Nature & Wildlife, Product Ads, Multi-Scene Short Films** | `references/genre-playbooks-10.md` |
 | **Dramaturgy, famous director lenses (Kubrick/Fincher/Spielberg/Nolan/Wong Kar-Wai/Wes Anderson/Kurosawa...), Real-Footage DV/VHS/Super8/Phone/CCTV, FPV drone & cat/POV routes, Seedance Shot-Memo** | `references/dramaturgy-directors-fpv.md` |
 | **FFmpeg cutting/concat/color grades, `-16 LUFS` mixing/ducking, subtitles, Remotion 10 Motion Rules, Viral Shorts transcript-first clipping, Music Video beat-grid sync, AI V2V region edits** | `references/video-editing-postprod.md` |
 | **Commercials, D2C ads, TikTok Shop hooks, 7 UGC/Avatar speaker lanes, Fashion Lookbooks, Amazon/Shopify PDP demos, Surreal Viral Ads, Product Fidelity Guards** | `references/ads-commercials-ugc.md` |

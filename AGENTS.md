@@ -17,6 +17,7 @@ This repository provides **`ai-video-prompt-master` v4.0.0** — a modular AI Vi
 
 ## On-Demand Reference Loading Map
 - **Model Compilers (11 engines):** `references/models-compilers.md`
+- **10 Genre Playbooks (Cinematic, Anime, Realistic Human, Comedy, Horror, Fantasy/Myth, Action, Wildlife, Ads, Short Films):** `references/genre-playbooks-10.md`
 - **Dramaturgy, Director Lenses, Real Footage & FPV:** `references/dramaturgy-directors-fpv.md`
 - **Video Editing, FFmpeg, Remotion & Viral Clipping:** `references/video-editing-postprod.md`
 - **Commercials, D2C Ads, Fashion & 7 UGC/Avatar Lanes:** `references/ads-commercials-ugc.md`

@@ -88,6 +88,7 @@ ai-video-prompt-master/
 ├── .cursor/rules/ai-video-prompt-master.mdc # Native Cursor always-on auto-enhancer rule
 └── references/
     ├── models-compilers.md                  # 11 Video Models (Seedance 2.5, Veo 3.1, Sora 2, LTX-2.5, Kling, Wan, H3, Runway, Vidu, Grok, Luma)
+    ├── genre-playbooks-10.md                # 10 Master Genre Playbooks (Cinematic, Anime, Realistic Human, Comedy, Horror, Fantasy/Myth, Action, Nature/Wildlife, Ads, Short Films)
     ├── dramaturgy-directors-fpv.md          # Scene Formula, Murch Rule of 6, 12 Director Lenses, Real-Footage Packs, FPV Routes, Shot-Memo
     ├── video-editing-postprod.md            # FFmpeg LUTs/Audio/Subs, Remotion 10 Rules, Viral Shorts Clipping, Music Video Sync, V2V Edit
     ├── ads-commercials-ugc.md               # 10 D2C Ad Formats, 7 UGC/Avatar Lanes, Fashion/PDP/Surreal Ads, Product Fidelity Guards

@@ -9,7 +9,7 @@ alwaysApply: true
 Whenever the user asks to create, generate, animate, edit, restyle, lip-sync, or plan ANY AI video (even with a brief casual prompt):
 
 1. **NEVER pass a raw casual user prompt straight to a video generation tool/MCP/API.**
-2. **Read `SKILL.md` and load ONLY the matching `references/*.md` module(s)** for the task's domain and target video engine (`models-compilers.md`, `dramaturgy-directors-fpv.md`, `video-editing-postprod.md`, `ads-commercials-ugc.md`, `mockups-product-motion.md`, `cartoon-3d-anime-vfx.md`, `voice-lipsync-continuity.md`, `failure-diagnosis-qc.md`).
+2. **Read `SKILL.md` and load ONLY the matching `references/*.md` module(s)** for the task's domain and target video engine (`models-compilers.md`, `genre-playbooks-10.md`, `dramaturgy-directors-fpv.md`, `video-editing-postprod.md`, `ads-commercials-ugc.md`, `mockups-product-motion.md`, `cartoon-3d-anime-vfx.md`, `voice-lipsync-continuity.md`, `failure-diagnosis-qc.md`).
 3. **Auto-Enhance using the 8 Hard Laws:**
    - Replace banned praise adjectives (`cinematic, epic, stunning, 4K, perfect, sad`) with concrete optics, motivated lighting (angle + Kelvin), and 3 concrete physical details.
    - Include subtle breath-like camera float (unless intentionally locked for claymation/CCTV/macro), ≥2 imperfection anchors, explicit counts/geography, terminal end state, IP sanitization, and copyright-safe sound hierarchy (`No background music` on Seedance 2.5 dialogue/foley).

@@ -1,11 +1,11 @@
-# 🎬 AI Video Prompt Master (v4.0) — Universal Multi-Agent Video Studio Skill
+# 🎬 AI Video Prompt Master (v4.5) — Universal Multi-Agent Video Studio & 10-Genre Skill
 
-[![Version](https://img.shields.io/badge/version-4.0.0-blue)](https://github.com/zedxlab/ai-video-prompt-master)
+[![Version](https://img.shields.io/badge/version-4.5.0-blue)](https://github.com/zedxlab/ai-video-prompt-master)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Agents](https://img.shields.io/badge/agents-Claude%20Code%20%7C%20OpenClaude%20%7C%20Codex%20%7C%20OpenCode%20%7C%20Cursor%20%7C%20Hermes-purple)](#install-for-any-ai-agent)
-[![Repos Synthesized](https://img.shields.io/badge/synthesized-60%2B%20GitHub%20repos-orange)](#synthesized-open-source-repositories-60-curated-sources)
+[![Repos Synthesized](https://img.shields.io/badge/synthesized-85%2B%20GitHub%20repos-orange)](#synthesized-open-source-repositories-85-curated-sources)
 
-An all-in-one, two-tier **Universal Agent Skill** synthesizing **60+ top open-source GitHub repositories** into a single production brain for **Claude Code, OpenClaude, OpenAI Codex CLI, OpenCode, OpenClaw, Cursor, Windsurf, Cline, and Hermes**.
+An all-in-one, two-tier **Universal Agent Skill** synthesizing **85+ top open-source GitHub repositories** into a single production brain for **Claude Code, OpenClaude, OpenAI Codex CLI, OpenCode, OpenClaw, Cursor, Windsurf, Cline, and Hermes**.
 
 Turns ANY AI agent into an **Always-On Video Director & Prompt Auto-Enhancer**: even when a user types a casual 5-word prompt (*"make a cool 3D dragon video"* or *"ek car rain video banao"*), the agent automatically intercepts it, loads the exact matching reference module, compiles director-grade optics, dramaturgy, physics locks, copyright-safe audio, and native syntax for **11 AI video engines + 4 edit/code engines**, runs the connected video tool, and inspects the rendered video with **Pass³ Visual QC + `F1–F19` failure triage**.
 
@@ -61,6 +61,7 @@ ai-video-prompt-master/
 │   └── ai-video-prompt-master.mdc               # Native Cursor alwaysApply auto-enhancer rule
 └── references/
     ├── models-compilers.md                      # 11 Engines: Seedance 2.5/2.0, Veo 3.1/Flow, Sora 2/Pro, LTX-2.5, Kling V3/V4, Wan 2.7, MiniMax H3, Runway Gen-4.5/Aleph 2, Vidu, Grok Imagine, Luma Ray + MCSLA + 4-Mode Router
+    ├── genre-playbooks-10.md                    # 10 Master Genre Playbooks: Cinematic Movies, Anime Battles, Realistic Humans, Funny/Comedy/Memes, Horror & Thriller, Fantasy & Mythology, Action & Adventure, Nature & Wildlife, Product Ads, Multi-Scene Short Films
     ├── dramaturgy-directors-fpv.md              # Scene Formula, 3 Details Law, Murch Rule of 6, 12 Director Lenses, Real-Footage Defect Packs (DV/VHS/Super8/Phone/CCTV), FPV Numbered-Stops & Red-Line Routes, Shot-Memo
     ├── video-editing-postprod.md                # 6-Layer Stack, 12 Cut Types, 10 FFmpeg Film LUTs, -16 LUFS & Ducking, 5 Subtitles, Remotion 10 Motion Rules, Viral Shorts Transcript-First Clipping, Music Video Beat Sync, AI V2V Editing
     ├── ads-commercials-ugc.md                   # 10 D2C Video Ad Formats, 7 UGC/Avatar Speaker Lanes, Fashion Lookbooks, Amazon/Shopify PDP Demos, Flash-Sale Batching, Surreal Viral Commercials, Product Fidelity Guard
@@ -72,9 +73,25 @@ ai-video-prompt-master/
 
 ---
 
-## 📚 Synthesized Open-Source Repositories (60+ Curated Sources)
+## 📚 Synthesized Open-Source Repositories (85+ Curated Sources)
 
-### 1. Seedance 2.5 / 2.0 & Real-Footage / Shot-Memo Systems (10 Repos)
+### 🎭 Dedicated 10-Genre Playbooks (`references/genre-playbooks-10.md`)
+| # | Genre Category | Core Craft & Newly Synthesized Repos |
+|---|---|---|
+| **1** | **Cinematic / Movie Scenes** | `DirectorSKILL` · `CSd0109/dark-cinematic-movie-still-prompts` · `SauronHan/hs-seedance-2-5` · `ZeroLu/awesome-seedance` · `chipfighter/video-prompt-skill` · `geekjourneyx/awesome-ai-video-prompts` · `laofa668/awesome-seedance-prompts` |
+| **2** | **Anime Videos & Battles** | `Kingsley-Cyber/Movement_Prose` (`SAKUGA-MLLM` + BLOCK Fight Engine) · `beshuaxian/higgsfield-seedance2-jineng` (`08-anime-action`) · `Aribk7/awesome-seedance` · `thoxakihiko/seedance-prompt-forge` · `uniqaiapp/awesome-ai-video-prompts` |
+| **3** | **Realistic Human Videos** | `BeatAPI/awesome-seedance-2-5-prompts` (8-view vlogger sheets) · `kingvid-ai/awesome-kling-4-prompts` · `jinbaozi/awesome-seedance` (`600+ verified cases`) · `MatrixNeoKozak/awesome-seedance` · `ianscrivener/seedance-prompt` |
+| **4** | **Funny / Comedy & Memes** | `DirectorSKILL` (Locked Deep-Focus Comedy) · `jinbaozi/awesome-seedance` (`seedance-meme-comedy` / `twist-comedy-skit`) · `opensource-works/awesome-ai-video-effect-prompts` (Horror-to-Wholesome Tonal Whiplash) · `HuyLe82US/awesome-seedance-prompts` · `makesupday/Awesome-Seedance-2.0-Prompt-and-Examples` · `siuserxiaowei/ai-dance-video-prompts` |
+| **5** | **Horror & Thriller** | `DirectorSKILL` (Empty-Space Dread & `8:1–16:1` Ratio) · `HuyLe82US/awesome-seedance-prompts` & `szj2ys/awesome-seedance-prompts` (Mirror-Latency Reflection Anomaly) · `jinbaozi/awesome-seedance` (`seedance-horror-suspense`) · `kingvid-ai/awesome-kling-4-prompts` (Bullet-Time Thriller) |
+| **6** | **Fantasy & Mythology** | `DirectorSKILL` (Grounded Mythic Weight) · `tong0619453646-dev/awesome-seedance-2.0-prompts` (Dragons & Claymation Odysseus) · `szj2ys/awesome-seedance-prompts` (Fluid vs Plasma Sword & Kraken) · `kingvid-ai/awesome-kling-4-prompts` (28s Dragon Attack) · `jinbaozi/awesome-seedance` (`seedance-epic-fantasy-scifi`) |
+| **7** | **Action & Adventure** | `apimodels/kling-4-0-prompts` (`275 Kling 4.0 action/fight prompts`) · `divolleggett/awesome-seedance-2-prompts` (Dojo Combat & Obstacle Chase) · `szj2ys/awesome-seedance-prompts` (Tollywood Ramp-Mo Stunts & Jet Combat) · `jinbaozi/awesome-seedance` (`Sports & Stunts`) · `Kingsley-Cyber/Movement_Prose` |
+| **8** | **Nature & Wildlife** | `Goku-OpenLab/seedance-2-prompts-datasets` (`2,110+ prompts` — BBC Otter Doc) · `luhui111/awesome-seedance-2-5-prompts` (Deep-Sea Coral Reef & Safari Cleanup) · `imagineVid/Awesome-seedance-2-5-prompts-and-skills` (4-Season Oner & Mid-Leap Leopard Orbit) · `Serennity007/awesome-video-prompts` |
+| **9** | **Product & Advertisement Videos** | `LichAmnesia/awesome-ad-video-prompts` · `cliprise/*` (Ads / Product / Fashion) · `iart-ai/ecommerce-video-skills` · `freeonlinehub/ViralVideoPrompts` · `luhui111/awesome-seedance-2-5-prompts` · `Creatify-AI/ai-ad-prompt-guide` · `scenario-labs/skills` |
+| **10** | **Storytelling / Short Films** | `oh-ashen-one/animated-short-storytelling` · `Johncross-Marvin/videoexpress-viral-story-agent` (5–20 min Two-Slot Cast Rotation) · `OSideMedia/higgsfield-ai-prompt-skill` (Top-Down Blocking + 8-Step Pipeline) · `agbelemi/google-flow-scripting-skill` · `zenstory-ai/drama-skills` · `OnlyShot` · `ManjuForge` · `jnMetaCode/ai-shortfilm-prompts` |
+
+---
+
+### 1. Seedance 2.5 / 2.0 & Real-Footage / Shot-Memo Systems (16 Repos)
 1. [`dexhunter/seedance2-skill`](https://github.com/dexhunter/seedance2-skill) — Official `@reference` syntax, camera dictionary, video edit & extend patterns
 2. [`MichaelCao1/Videoprompt`](https://github.com/MichaelCao1/Videoprompt) — Production-grade Seedance 2.5 Shot-Memo format (`PACING/OPTICS/ACTION TIMING/POSITIVE CONSTRAINTS`)
 3. [`ianscrivener/seedance-prompt`](https://github.com/ianscrivener/seedance-prompt) *(adapted from `zhouwei713/seedance-prompt`)* — Real Footage Design, Equipment Defect Packs (`DV/VHS/Super8/Phone/CCTV`) & Atmosphere-to-Phenomenon table
@@ -149,6 +166,30 @@ ai-video-prompt-master/
 62. [`Anil-matcha/zack-d-films-ai-video-generator`](https://github.com/Anil-matcha/zack-d-films-ai-video-generator) & [`zeshanyousaf/zeesh-skills`](https://github.com/zeshanyousaf/zeesh-skills) — Zack D. Films 3D curiosity-loop cutaways & polymer clay SSS shaders
 63. [`adilfuza94-cpu/pixar-cinematic-prompts-skill`](https://github.com/adilfuza94-cpu/pixar-cinematic-prompts-skill) & [`artemnovitckii/claude-animation-skills`](https://github.com/artemnovitckii/claude-animation-skills) — Theatrical 3D 10-lighting matrix + 11 stylized explainer formats
 64. [`JohnHeibel/ClaudeAnimationBase`](https://github.com/JohnHeibel/ClaudeAnimationBase) & [`JohnHeibel/PDoomVideo`](https://github.com/JohnHeibel/PDoomVideo) — Hand-painted watercolour cartoons (`p5.js` + `p5.brush`, 31 acted emotions)
+
+### 7. Dedicated 10-Genre Vaults: Anime Battles, Horror, Comedy, Fantasy/Myth, Action, Wildlife & Storytelling (22 Repos)
+65. [`Kingsley-Cyber/Movement_Prose`](https://github.com/Kingsley-Cyber/Movement_Prose) — `SAKUGA-MLLM-3.1-CAUSAL` + BLOCK Fight Engine martial-arts & anime battle prompt compiler
+66. [`beshuaxian/higgsfield-seedance2-jineng`](https://github.com/beshuaxian/higgsfield-seedance2-jineng) (`08-anime-action`) — Anime battle & mecha cockpit dual-light action skill
+67. [`Aribk7/awesome-seedance`](https://github.com/Aribk7/awesome-seedance) — High-fidelity anime crossover dialogue, 10 animation styles & short-drama vault
+68. [`thoxakihiko/seedance-prompt-forge`](https://github.com/thoxakihiko/seedance-prompt-forge) — Structured Seedance 2.5 / dark-anime / cyberpunk CLI compiler & validator
+69. [`jinbaozi/awesome-seedance`](https://github.com/jinbaozi/awesome-seedance) & [`MatrixNeoKozak/awesome-seedance`](https://github.com/MatrixNeoKozak/awesome-seedance) — 600+ verified cases, 260+ cross-model retests & 30+ genre skills (comedy, horror, fantasy, stunts, pets)
+70. [`HuyLe82US/awesome-seedance-prompts`](https://github.com/HuyLe82US/awesome-seedance-prompts) & [`szj2ys/awesome-seedance-prompts`](https://github.com/szj2ys/awesome-seedance-prompts) — Mirror-Latency Horror, Fluid/Plasma Fantasy Sword, Tollywood Action Stunts, Comedy & Memes
+71. [`opensource-works/awesome-ai-video-effect-prompts`](https://github.com/opensource-works/awesome-ai-video-effect-prompts) — Viral found-footage paranormal & tonal-whiplash comedy effects
+72. [`makesupday/Awesome-Seedance-2.0-Prompt-and-Examples`](https://github.com/makesupday/Awesome-Seedance-2.0-Prompt-and-Examples) — Meme comedy, high-society viral short drama & multi-shot storytelling arcs
+73. [`siuserxiaowei/ai-dance-video-prompts`](https://github.com/siuserxiaowei/ai-dance-video-prompts) — Photo-to-dance viral meme moves & natural pet-anatomy dance locks
+74. [`tong0619453646-dev/awesome-seedance-2.0-prompts`](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts) — 175 verified clips across Dragons/Fantasy, Claymation Mythology (Odysseus), Anime & Lifestyle
+75. [`kingvid-ai/awesome-kling-4-prompts`](https://github.com/kingvid-ai/awesome-kling-4-prompts) — Kling 4.0 Dragon Attack, Bullet-Time Rural Thriller Explosion, Natural Vloggers & Film-Set Ensemble
+76. [`apimodels/kling-4-0-prompts`](https://github.com/apimodels/kling-4-0-prompts) — 275 real Kling 4.0 prompts covering Martial Arts Brawls, Superpowers, Parkour & Car Chases
+77. [`divolleggett/awesome-seedance-2-prompts`](https://github.com/divolleggett/awesome-seedance-2-prompts) — Dojo Martial Arts speed-ramping, Marketplace Obstacle Chase & Hitchcock Elevator Vertigo
+78. [`Goku-OpenLab/seedance-2-prompts-datasets`](https://github.com/Goku-OpenLab/seedance-2-prompts-datasets) — 2,110+ open-source prompt dataset (BBC wildlife documentary telephoto blueprints)
+79. [`luhui111/awesome-seedance-2-5-prompts`](https://github.com/luhui111/awesome-seedance-2-5-prompts) — Deep-sea coral reef / jellyfish, multi-keyframe concept films & safari drone-removal inpainting
+80. [`ZeroLu/awesome-seedance`](https://github.com/ZeroLu/awesome-seedance) — Hollywood Le Mans racing, Kurosawa samurai dolly-zoom & aerial fantasy glider
+81. [`SauronHan/hs-seedance-2-5`](https://github.com/SauronHan/hs-seedance-2-5) — Native Doubao Seedance 2.5 4-stage compiler, dual-color trajectory & 3D animatic driving
+82. [`CSd0109/dark-cinematic-movie-still-prompts`](https://github.com/CSd0109/dark-cinematic-movie-still-prompts) — Nolan, Villeneuve & Fincher 2.39:1 dark anamorphic movie still prompts
+83. [`chipfighter/video-prompt-skill`](https://github.com/chipfighter/video-prompt-skill) — Physical-fact camera staging, restrained acting & 3-view character ref orchestration
+84. [`geekjourneyx/awesome-ai-video-prompts`](https://github.com/geekjourneyx/awesome-ai-video-prompts) & [`laofa668/awesome-seedance-prompts`](https://github.com/laofa668/awesome-seedance-prompts) — Cross-model audio-visual sync & multi-genre prompt vaults
+85. [`oh-ashen-one/animated-short-storytelling`](https://github.com/oh-ashen-one/animated-short-storytelling) — Living `SKILL.md` + `LEARNINGS.md` scored production log for animated short films
+86. [`Johncross-Marvin/videoexpress-viral-story-agent`](https://github.com/Johncross-Marvin/videoexpress-viral-story-agent) — 5–20 minute multi-character long-form storytelling, Script Retention QA Gate & Two-Slot Cast Rotation
 
 ---
 

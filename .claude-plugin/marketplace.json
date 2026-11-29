@@ -5,15 +5,15 @@
     "url": "https://github.com/zedxlab"
   },
   "metadata": {
-    "description": "AI Video Prompt Master v4.0 — Universal Multi-Model Video Studio Skill Suite (60+ synthesized repos)",
-    "version": "4.0.0"
+    "description": "AI Video Prompt Master v4.5 — Universal Multi-Model Video Studio & 10-Genre Playbooks Skill Suite (85+ synthesized repos)",
+    "version": "4.5.0"
   },
   "plugins": [
     {
       "name": "ai-video-prompt-master",
       "source": "./",
-      "description": "Always-on AI video director & prompt auto-enhancer for Seedance 2.5, Veo 3.1, Sora 2, LTX-2.5, Kling 3.0, Wan 2.7, MiniMax H3, Runway Gen-4.5, FFmpeg, Remotion, HyperFrames, and Blender.",
-      "version": "4.0.0",
+      "description": "Always-on AI video director, 10-genre playbooks & prompt auto-enhancer for Seedance 2.5, Veo 3.1, Sora 2, LTX-2.5, Kling 3.0/4.0, Wan 2.7, MiniMax H3, Runway Gen-4.5, FFmpeg, Remotion, HyperFrames, and Blender.",
+      "version": "4.5.0",
       "license": "MIT",
       "category": "creative-media"
     }
